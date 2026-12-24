@@ -1,6 +1,13 @@
 # Gym Knowledge Skill
 
-A comprehensive, indexed knowledge base for gym/workout questions that AI assistants can query to provide accurate fitness guidance.
+A coach-first, indexed knowledge base for gym and workout questions — workout splits, exercise form, home and dumbbell-only routines, programming, recovery, nutrition and injury substitutions. AI assistants use it to give concrete, safe training plans with short, relevant cautions.
+
+## Install (Claude Code)
+
+```bash
+mkdir -p ~/.claude/skills
+git clone https://github.com/Pokeshibo/gym-knowledge-skill.git ~/.claude/skills/gym-knowledge
+```
 
 ## 📚 What This Skill Provides
 
