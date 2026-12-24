@@ -206,7 +206,7 @@ Structured variation of training variables (volume, intensity, frequency) over t
 
 - **Week 1-2**: Establish baseline at RPE 7-8
 - **Week 3-4**: Increase weight 5% or add 1-2 reps at same weight
-- **Deload**: Every 8 weeks, reduce volume 50% (see `references/recovery-best-practices.md`)
+- **Deload**: See canonical deload rule in `references/recovery-best-practices.md`.
 - **Repeat cycle**
 
 ## **Recovery Principles**
