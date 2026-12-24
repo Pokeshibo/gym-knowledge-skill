@@ -95,7 +95,7 @@ Friday: Full Body (same or slight variations)
 | **Sets per exercise** | 3-4 work sets per exercise |
 | **Repetitions per set** | 6-12 (hypertrophy) or 3-5 (strength blocks) |
 | **Rest intervals** | 60-120 seconds (hypertrophy), 2-3 min (strength) |
-| **Progressive overload** | Weekly small increases, deload every 8 weeks (see `references/recovery-best-practices.md`) |
+| **Progressive overload** | Weekly small increases; canonical deload rule in `references/recovery-best-practices.md` |
 | **RPE target** | 7-8 on working sets, auto-regulate based on daily readiness |
 | **Training split** | Upper/Lower 4x/week or PPL 3x/week (one cycle) |
 | **Exercise mastery** | Good form on compounds, can troubleshoot common faults |
@@ -133,7 +133,7 @@ Weekend: Rest
 | **Double progression** | Stay at same weight until you can complete all sets/reps at target RPE, then increase weight | Most common, sustainable for intermediates |
 | **Triple progression** | Complete prescribed reps 3 sessions in a row, then increase weight | When double progression stalls |
 | **Autoregulation (RPE)** | Adjust weight based on daily readiness (RPE 7-8 target) | When life stress, sleep, nutrition vary |
-| **Deload** | Every 8 weeks, reduce volume 50% (see `references/recovery-best-practices.md`) | Scheduled, or sooner if fatigue signs appear |
+| **Deload** | See canonical deload rule in `references/recovery-best-practices.md` | Scheduled, or sooner if fatigue signs appear |
 
 ### **Intermediate Periodization Example (8-Week Cycles)**
 
@@ -166,7 +166,7 @@ Weekend: Rest
 
 **DO:**
 - Use autoregulation (RPE) based on daily feelings
-- Deload proactively every 8 weeks (see `references/recovery-best-practices.md`)
+- Deload proactively per canonical rule in `references/recovery-best-practices.md`
 - Track workouts (logbook or app)
 - Address weak points intentionally
 - Balance training with life stress (work, family, etc.)
@@ -250,7 +250,7 @@ Sunday: Rest or active recovery
 | **Drop sets** | After final set, reduce weight 50%, continue to failure | High metabolic demand, use on accessories |
 | **Competition-style 1RM** | Test 1RM every 8-12 weeks with proper warm-up/safety | Moderate risk, provides feedback for programming |
 | **Velocity-based training** | Use bar speed to auto-regulate (fast = increase weight, slow = decrease) | High tech, requires VBT equipment |
-| **Advanced deload** | Every 8 weeks (see `references/recovery-best-practices.md`), or sooner if 2+ fatigue signs appear | Necessary for high-volume advanced trainees |
+| **Advanced deload** | See canonical deload rule in `references/recovery-best-practices.md` | Necessary for high-volume advanced trainees |
 
 ### **Advanced Periodization (Block Structure)**
 
@@ -387,7 +387,3 @@ ELITE/SPECIALIZED (5+ years + specific goals)
 6. □ I may have specific goals (strength competition, physique, etc.)
 
 **If 4+ Yes: You're likely Advanced**
-
----
-
-**Reference for Gym Knowledge Skill**. For AI queries, use the prompt template in `SKILL.md`.

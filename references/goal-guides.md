@@ -159,7 +159,7 @@ Goal-specific programming guides for AI-assisted routine design and periodizatio
 - **Primary method**: Increase weight on bar (double progression)
 - **Triple progression**: Stay at same weight until all sets/reps completed at target RPE
 - **Test 1RM**: Every 8-12 weeks, or at end of each mesocycle
-- **Deload**: Every 8 weeks per `references/recovery-best-practices.md` (5/3/1 has its own 4-week cycle with week 4 as a deload)
+- **Deload**: See canonical deload rule in `references/recovery-best-practices.md` (5/3/1 has its own 4-week cycle with week 4 as a deload)
 
 ### **Exercise Selection for Strength**
 
@@ -378,7 +378,7 @@ Goal-specific programming guides for AI-assisted routine design and periodizatio
 3. **Flexibility**: Adapt training to life changes (travel, injury, schedule)
 4. **Progress tracking**: Log workouts, watch progression over months/years
 5. **Injury prevention**: Always prioritize form over weight
-6. **Rest weeks**: Deload every 8 weeks (see `references/recovery-best-practices.md`)
+6. **Rest weeks**: Follow canonical deload rule in `references/recovery-best-practices.md`
 7. **Age adaptation**: Training changes with age, focus on mobility and joint health
 8. **Social support**: Training partners, communities, or AI accountability
 
@@ -524,7 +524,3 @@ Goal-specific programming guides for AI-assisted routine design and periodizatio
 - **Hip flexor stretching**: Especially for desk athletes / sport with running
 - **Core stability**: Anti-extension (planks) and anti-rotation (Pallof press)
 - **Regular mobility work**: 10-15 minutes daily or 3x/week
-
----
-
-**Reference for Gym Knowledge Skill**. For AI queries, use the prompt template in `SKILL.md`.

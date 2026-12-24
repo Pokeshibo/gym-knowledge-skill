@@ -259,5 +259,4 @@ Curated exercise database with form guides, muscle targets, and programming info
 
 ---
 
-**Reference for Gym Knowledge Skill**. For AI queries, use the prompt template in `SKILL.md`.
 **No gym access?** See `references/home-and-dumbbell-workouts.md` for bodyweight and dumbbell-only options.

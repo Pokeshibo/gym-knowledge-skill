@@ -196,8 +196,8 @@ Combine pulses/dal with grains (rice, roti, millets) across the day to cover ess
 ### **Deload Weeks**
 
 #### **When to Deload (Canonical Rule)**
-- **Every 8 weeks** of consistent training: reduce volume by 50% for 5-7 days
-- **Or sooner when 2+ deload symptoms present**:
+- **Every 6-8 weeks** of consistent training: reduce volume by 50% for 5-7 days
+- **Sooner if fatigue signs appear** (2+ of the following):
   - Persistent fatigue (48+ hours post-workout)
   - Strength declining 2+ workouts in a row
   - Joint pain or niggle that doesn't resolve
@@ -217,7 +217,7 @@ Combine pulses/dal with grains (rice, roti, millets) across the day to cover ess
 #### **Deload Week Guidelines**
 
 - **Plan ahead**: Schedule deload week in advance (part of periodization)
-- **Schedule**: Every 8 weeks, or after 7-8 weeks of progressive overload (see above)
+- **Schedule**: Every 6-8 weeks, or sooner if fatigue signs appear (see above)
 - **Active vs total**: Light movement OK (walking, mobility), avoid heavy training
 - **Nutrition**: Maintain protein, may reduce slightly if calorie deficit
 - **Sleep**: Prioritize 8+ hours during deload week
@@ -363,7 +363,3 @@ Combine pulses/dal with grains (rice, roti, millets) across the day to cover ess
 - **Hydration**: Same or slightly less than training days
 - **Carbs**: May reduce slightly on complete rest days if in fat loss phase
 - **Priority**: Maintain habits, don't use rest days as "cheat days" entirely
-
----
-
-**Reference for Gym Knowledge Skill**. For AI queries, use the prompt template in `SKILL.md`.

@@ -94,7 +94,7 @@ Week 17+: Deload or reassess (deload frequency: `references/recovery-best-practi
 - Track performance weekly
 
 ### **Deload Weeks**
-Follow the canonical deload rule in `references/recovery-best-practices.md` (every 8 weeks, reduce volume by 50% for 5-7 days, or sooner if fatigue signs appear).
+Follow the canonical deload rule in `references/recovery-best-practices.md` (do not repeat the number here).
 
 ## **Split Comparison Matrix**
 
@@ -137,7 +137,3 @@ Intermediate (Upper/Lower 4x/week or PPL 3x/week)
     ↓ 12+ months consistent training
 Advanced (PPL 5-6x/week or specialized split)
 ```
-
----
-
-**Reference for Gym Knowledge Skill**. For AI queries, use the prompt template in `SKILL.md`.

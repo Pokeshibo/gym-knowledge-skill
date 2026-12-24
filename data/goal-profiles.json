@@ -28,7 +28,7 @@
       "sample_weekly_structure": {
         "training_days": "4_to_5",
         "rest_days": "2_to_3",
-        "deload_week": "every_8_weeks_see_references/recovery-best-practices.md"
+        "deload_week": "see_references/recovery-best-practices.md"
       }
     },
     "strength": {
@@ -50,7 +50,7 @@
         "double_progression",
         "triple_progression",
         "1rm_test_every_8_to_12_weeks",
-        "every_8_weeks_see_references/recovery-best-practices.md"
+        "see_references/recovery-best-practices.md"
       ],
       "nutrition_guidelines": {
         "protein_per_kg": "see references/recovery-best-practices.md#protein-intake-guidelines",
@@ -61,7 +61,7 @@
       "sample_weekly_structure": {
         "training_days": 3,
         "rest_days": 4,
-        "deload_week": "every_8_weeks_see_references/recovery-best-practices.md"
+        "deload_week": "see_references/recovery-best-practices.md"
       }
     },
     "fat_loss": {
@@ -94,7 +94,7 @@
       "sample_weekly_structure": {
         "training_days": "3_to_5",
         "cardio_sessions": "2_to_3_sessions_20_to_40_minutes",
-        "deload_week": "every_8_weeks_see_references/recovery-best-practices.md"
+        "deload_week": "see_references/recovery-best-practices.md"
       }
     },
     "maintenance": {
@@ -115,7 +115,7 @@
       "progression_methods": [
         "maintain_current_levels_no_ambitious_progression",
         "focus_on_form_and_consistency",
-        "every_8_weeks_see_references/recovery-best-practices.md"
+        "see_references/recovery-best-practices.md"
       ],
       "nutrition_guidelines": {
         "protein_per_kg": "see references/recovery-best-practices.md#protein-intake-guidelines",
@@ -125,7 +125,7 @@
       "sample_weekly_structure": {
         "training_days": 3,
         "rest_days": 4,
-        "deload_week": "every_8_weeks_see_references/recovery-best-practices.md"
+        "deload_week": "see_references/recovery-best-practices.md"
       }
     },
     "athletic_performance": {
@@ -146,7 +146,7 @@
       "exercise_selection_ratio": "compounds_power_focus + sport_specific",
       "progression_methods": [
         "periodized_blocks_anatomical_adaptation_hypertrophy_strength_peak",
-        "every_8_weeks_see_references/recovery-best-practices.md",
+        "see_references/recovery-best-practices.md",
         "velocity_based_auto_regulate_if_available"
       ],
       "nutrition_guidelines": {
@@ -159,7 +159,7 @@
         "gym_days": "2_to_4",
         "sport_practices": "varies_by_sport",
         "plyometrics": "2_to_3x_per_week_low_volume",
-        "deload": "every_8_weeks_see_references/recovery-best-practices.md"
+        "deload": "see_references/recovery-best-practices.md"
       }
     }
   }

@@ -24,7 +24,7 @@ The gradual increase of stress placed upon the body during exercise. The body ad
 
 - **Weekly progression**: Aim for small increases each week (micro-progression)
 - **Monthly progression**: Larger increases (5-10% weight or 2-4 reps)
-- **Long-term**: Periodization (deload every 8 weeks — see `references/recovery-best-practices.md`)
+- **Long-term**: Periodization (see canonical deload rule in `references/recovery-best-practices.md`)
 - **Never sacrifice form** for weight/reps
 - **Deload when progress stalls** 2-3 consecutive workouts
 
@@ -83,7 +83,7 @@ Structured variation of training variables (volume, intensity, frequency) over t
 |-----------------|------------------|----------------------------|---------------------|
 | **Beginner** | 2x/week per muscle | 1x/week | 3x/week (if well-recovered) |
 | **Intermediate** | 2x/week per muscle | 1x/week | 3x/week (with auto-regulation) |
-| **Advanced** | 2-3x/week per muscle | 2x/week | 4-5x/week (steroid-assisted or advanced recovery) |
+| **Advanced** | 2-3x/week per muscle | 2x/week | 3x/week (natural trainees, with auto-regulation and adequate recovery) |
 
 ### **Weekly Training Frequency by Goal**
 
@@ -230,7 +230,7 @@ Structured variation of training variables (volume, intensity, frequency) over t
 - **Hydration**: 35ml per kg bodyweight daily + 500ml per hour exercise
 
 ### **Deload Weeks**
-See `references/recovery-best-practices.md` for the canonical deload protocol (every 8 weeks, reduce volume by 50% for 5-7 days, or sooner if fatigue signs appear).
+See `references/recovery-best-practices.md` for the canonical deload protocol.
 
 ### **Active Recovery**
 - **Light cardio**: 20-30 minutes walking, cycling, swimming
@@ -298,7 +298,3 @@ Back-off Sets (3 × 85% of top set weight):
 1RM = 100 ÷ (1 - 0.0238 × 8) = 100 ÷ (1 - 0.1904) = 100 ÷ 0.8096 = 123.5kg
 
 **Note**: Formulas provide estimates, actual 1RM may vary. Test 1RM periodically (every 8-12 weeks) with proper warm-up and safety.
-
----
-
-**Reference for Gym Knowledge Skill**. For AI queries, use the prompt template in `SKILL.md`.
