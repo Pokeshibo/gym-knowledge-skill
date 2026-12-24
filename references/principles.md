@@ -153,10 +153,12 @@ Structured variation of training variables (volume, intensity, frequency) over t
 
 | Goal | Beginner | Intermediate | Advanced |
 |------|----------|--------------|----------|
-| **Hypertrophy** | 6-8 sets | 10-15 sets | 15-20+ sets |
+| **Hypertrophy** | about 8-12 sets | 10-15 sets | 15-20+ sets |
 | **Strength** | 3-5 sets | 5-8 sets | 8-10 sets |
 | **Maintenance** | 3-5 sets | 5-8 sets | 5-8 sets |
 | **Fat Loss** | 6-10 sets | 10-15 sets | 12-18 sets |
+
+These are guidelines, not hard limits: individual recovery, training history, and response vary, so adjust volume to what you can recover from and progress with.
 
 ### **Sets per Exercise**
 
