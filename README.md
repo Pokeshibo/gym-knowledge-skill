@@ -15,7 +15,7 @@ This skill gives AI assistants access to a structured, searchable gym knowledge 
 
 ## 🔍 How AI Assistants Can Use This Skill
 
-### Query Examples
+### **Query Examples**
 
 > "I can train 4 days/week, I'm intermediate, goal is hypertrophy - what split should I use?"
 > "What are the best compound exercises for chest development with proper form?"
@@ -23,7 +23,7 @@ This skill gives AI assistants access to a structured, searchable gym knowledge 
 > "How should I structure progressive overload for deadlifts?"
 > "I have a shoulder injury - what exercises should I avoid and substitute?"
 
-### Supported Query Topics
+### **Supported Query Topics**
 
 | Category | Example Queries |
 |----------|-----------------|
@@ -37,8 +37,8 @@ This skill gives AI assistants access to a structured, searchable gym knowledge 
 
 ```
 gym-knowledge/
-├── SKILL.md                    # This file - skill description and usage
-├── README.md                   # This file - overview and structure
+├── SKILL.md                    # This file - skill description and usage (short: when to use, safety, which reference)
+├── README.md                   # This file - overview, structure, and detailed prompt template
 ├── references/                 # Indexed knowledge base (never edit these directly)
 │   ├── splitting-guide.md      # Workout split selection matrix and guides
 │   ├── exercise-database.md    # Curated exercise database with form guides
@@ -48,39 +48,29 @@ gym-knowledge/
 │   ├── injury-substitutions.md # Exercise substitutions for common injuries
 │   ├── experience-levels.md    # Beginner/intermediate/advanced progressions
 │   └── prompt-template.md      # Standardized prompt format for AI queries
-├── data/                       # Structured data files (JSON)
+├── data/                       # Structured data files (JSON, CSV)
 │   ├── exercise-catalog.json   # Machine-readable exercise database
 │   ├── split-matrix.json       # Split selection lookup table
 │   └── goal-profiles.json      # Goal-based routine profiles
-└── prompt-template.md          # Standardized prompt format for AI assistants
+└── tools/                      # Query/utility scripts (optional)
 ```
 
-## 🚀 Quick Start
+## 📄 **Standardized Prompt Template (Complete)**
 
-### For AI Assistants
-
-Copy this prompt and give it to any AI assistant:
-
-```yaml
-You have access to the Gym Knowledge Skill. I want to ask gym-related fitness questions. Please use the indexed knowledge base to answer accurately.
-
-Here is my question: [INSERT YOUR QUESTION]
-```
-
-### Example Prompt
+Copy this prompt and give it to any AI assistant for consistent, high-quality answers:
 
 ```
 You are a fitness expert with access to a comprehensive Gym Knowledge Skill. The knowledge base covers six major categories:
 
 1. WORKOUT SPLITTING - Selection matrix matching splits to training days, experience, and goals. Sample weekly schedules for each split type. Progression strategies and auto-regulation tips.
 
-2. EXERCISE DATABASE - Curated exercise database with muscles targeted, proper form, and variations.
+2. EXERCISE DATABASE - Curated exercise database with primary/secondary muscles targeted, proper form cues, common mistakes, equipment requirements, difficulty levels, rep ranges, and variations (barbell, dumbbell, machine, bodyweight).
 
-3. TRAINING PRINCIPLES - Progressive overload methods, periodization models, RPE and auto-regulation guidelines, volume guidelines.
+3. TRAINING PRINCIPLES - Progressive overload methods (weight, reps, sets, rest, frequency). Periodization models (linear, undulating, block). RPE and auto-regulation guidelines. Volume guidelines (sets per muscle per week by goal). Intensity zones (%1RM by rep range).
 
-4. GOAL-SPECIFIC PROGRAMMING - Hypertrophy (10-20 sets/muscle/week), Strength (5-8 sets/muscle/week), Fat loss (maintain muscle in deficit), Maintenance (3-8 sets/muscle/week), Athletic performance (sport-specific).
+4. GOAL-SPECIFIC PROGRAMMING - Hypertrophy (10-20 sets/muscle/week, 6-12 reps, 65-80% 1RM). Strength (5-8 sets/muscle/week, 1-6 reps, 80-100% 1RM). Fat loss (maintain muscle in deficit, moderate-high volume, 30-60s rest). Maintenance (3-8 sets/muscle/week, sustainable volume). Athletic performance (sport-specific, power development).
 
-5. RECOVERY BEST PRACTICES - Sleep optimization (7-9 hours, hygiene, tracking), Nutrition (protein 1.6-2.5g/kg, carb timing, hydration 35ml/kg), Deload protocols (every 8-12 weeks, 50% volume reduction), Active recovery (light cardio, foam rolling, stretching), Injury prevention (warm-up, mobility, form cues).
+5. RECOVERY BEST PRACTICES - Sleep optimization (7-9 hours, hygiene, tracking). Nutrition (protein 1.6-2.5g/kg, carb timing, hydration 35ml/kg). Deload protocols (every 8-12 weeks, 50% volume reduction). Active recovery (light cardio, foam rolling, stretching). Injury prevention (warm-up, mobility, form cues).
 
 6. EXPERIENCE LEVEL GUIDANCE - Beginner (0-6 months): 3 days/week full body, form focus, newbie gains. Intermediate (6-18 months): 4-5 days/week upper/lower or PPL, progressive overload, deload every 6-8 weeks. Advanced (18+ months): 5-6 days/week specialized splits, advanced progression methods, block periodization.
 
@@ -106,6 +96,94 @@ H) TIMELINE EXPECTATIONS: Realistic timeframe for seeing results (strength vs mu
 
 User's specific situation and question: [PASTE USER'S ACTUAL QUESTION HERE]
 ```
+
+## **Prompt Variation Examples**
+
+### **Variation 1: Quick Query (abbreviated)**
+```
+You have Gym Knowledge Skill access. Quick question: "I train 3 days/week, beginner, goal is strength - what split?"
+
+Please answer with:
+- Optimal split
+- Sample 3-day schedule
+- 2 key exercises with form cues
+- Progression approach for first 4 weeks
+```
+
+### **Variation 2: Injury Modification**
+```
+You have Gym Knowledge Skill access with injury-substitutions reference. Question: "I have shoulder pain during overhead press, what can I substitute and how should I modify my upper body day?"
+
+Please answer with:
+- Shoulder-safe substitutions
+- Modified upper body routine
+- Form cues for substitutions
+- When to return to original exercise
+```
+
+### **Variation 3: Goal-Specific**
+```
+You have Gym Knowledge Skill access with goal-guides reference. Question: "I want to lose fat while maintaining muscle, I can train 4 days/week, intermediate level. What should I do?"
+
+Please answer with:
+- Optimal split for fat loss + muscle retention
+- Sample 4-day schedule
+- Exercise selection and rep ranges
+- Nutrition guidelines (protein, calorie deficit)
+- Cardio recommendations
+- Progression/maintenance strategy
+```
+
+### **Variation 4: Program Design from Scratch**
+```
+You have full Gym Knowledge Skill access. Design a complete 12-week program for me.
+
+Please include:
+- Training split and rationale
+- Weekly schedule (which days which muscle groups)
+- Exercise list with sets, reps, RPE targets for each week
+- Progressive overload plan across 12 weeks
+- Deload weeks placement
+- Goal-specific focus (as specified by user below)
+- Recovery recommendations
+- Expected adaptations timeline
+
+User's goal specification: [WHAT IS THEIR GOAL: hypertrophy/strength/fat loss/maintenance/athletic performance]
+```
+
+## **Query Routing Guide for AI Assistants**
+
+| User Question Keywords | Route To Knowledge Area | Key Reference Files |
+|------------------------|------------------------|---------------------|
+| "split", "days per week", "schedule", "upper lower", "PPL" | splitting-guide.md | splitting-guide.md |
+| "exercise", "form", "technique", "which exercise", "muscle target" | exercise-database.md | exercise-database.md |
+| "progressive overload", "RPE", "sets per week", "periodization" | principles.md | principles.md |
+| "hypertrophy", "strength", "fat loss", "gain muscle", "recomposition" | goal-guides.md | goal-guides.md |
+| "sleep", "protein", "deload", "recovery", "injury" | recovery-best-practices.md | recovery-best-practices.md |
+| "beginner", "intermediate", "advanced", "how long", "new to gym" | experience-levels.md | experience-levels.md |
+| "shoulder pain", "knee pain", "back injury", "substitute", "modify" | injury-substitutions.md | injury-substitutions.md |
+
+## **AI Response Quality Checklist**
+
+**Must include in response (checklist):**
+- [] User's situation acknowledged (training days, experience, goal)
+- [] Specific, actionable answer provided
+- [] Relevant knowledge from indexed base referenced
+- [] Split recommendation with rationale
+- [] Sample schedule provided
+- [] Exercise selection with form cues
+- [] Progression strategy outlined
+- [] Recovery/nutrition recommendations included
+- [] Any warnings/modifications for their situation
+- [] Realistic timeline expectations
+- [] Beginner/intermediate/advanced considerations addressed
+
+**Optional but valuable:**
+- [] Personal preference considerations (equipment access, training location)
+- [] Optional advanced techniques if appropriate
+- [] Tracking suggestions (workout log, RPE monitoring)
+- [] When to reassess/change approach
+- [] Additional resources if user wants to dive deeper
 
 ## 🛡️ Security
 

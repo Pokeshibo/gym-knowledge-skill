@@ -60,13 +60,13 @@
         "best_for": "intermediates_balanced_4_days"
       },
       "push_pull_legs": {
-        "optimal_days": 3_to_6,
+        "optimal_days": "3_to_6",
         "muscles_per_session": "one_push_one_pull_one_legs",
         "weekly_per_muscle": "1_to_3_depending_on_frequency",
         "best_for": "natural_trainees_efficient_3_to_6_days"
       },
       "bro_split": {
-        "optimal_days": 5_to_6,
+        "optimal_days": "5_to_6",
         "muscles_per_session": "one_body_part_per_session",
         "weekly_per_muscle": 1,
         "best_for": "advanced_bodybuilding_5_to_6_days"

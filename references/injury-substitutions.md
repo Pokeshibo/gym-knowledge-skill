@@ -1,7 +1,7 @@
 # Exercise Injury Substitutions Reference
 
 ## **Purpose**
-Exercise substitutions for common training injuries and limitations, allowing AI-assisted program modification.
+Exercise substitutions for common training injuries and limitations, allowing AI-assisted program modification. **IMPORTANT: Consult a doctor or physiotherapist for any persistent pain or diagnosed injury before starting modified routines.**
 
 ## **Shoulder Injuries/limitations**
 
@@ -12,7 +12,7 @@ Exercise substitutions for common training injuries and limitations, allowing AI
 | **Overhead press** | Seated Arnold press | Rotational movement, better shoulder tracking | Start light, stop if pinching sensation |
 | **Overhead press** | Push-ups (hands elevated) | Closed-chain, less shoulder stress than overhead | Hands on bench/box, 15-30° elevation |
 | **Lateral raises** | Band face pulls | Rear delt work, external rotation healthy | Focus on scapular retraction, external rotation |
-| **Lateral raises** | Upright rows (narrow grip) | Reduced shoulder abduction angle | Grip narrow, pull to upper chest not shoulders |
+| **Lateral raises** | **Light scapular-plane raises** | **Pain-free range, natural shoulder path** | **Arm at 30-45° forward plane, light weight, stop if pain** |
 | **Bench press** | Dumbbell bench press | Independent movement, natural shoulder path | Keep wrists neutral, 45° elbow angle |
 | **Bench press** | Chest press machine | Fixed path, controlled range | Adjust seat, keep back against pad |
 | **Pull-ups** | Lat pulldown | Vertical pull, adjustable weight | Wide or narrow grip, focus on chest-to-bar |
@@ -26,8 +26,10 @@ Exercise substitutions for common training injuries and limitations, allowing AI
 |----------|-------------|--------|-------|
 | External rotation with band | Isometric external rotation | Rotator cuff activation | Wall or elbow at 90°, push against wall |
 | Internal rotation with band | Isometric internal rotation | Rotator cuff activation | Same position, opposite direction |
-| Full can raise | Empty can raise (thumb down) | Reduced impingement risk | Arm in scapular plane, not fully elevated |
+| **Full can raise (thumb up)** | **Maintain full can exercise** | **Deltoid strengthening** | **Arm in scapular plane, thumb up, pain-free range** |
 | Military press | Push-up plus | Shoulder blade stability | Plus movement at bottom of push-up |
+
+**Note on "Empty can" raise**: The "empty can" variation (thumb down) is NOT recommended as a substitute for shoulder impingement, as it can increase impingement risk. The "full can" raise (thumb up) in a pain-free range is the recommended exercise.
 
 ## **Lower Back Injuries/limitations**
 
@@ -65,7 +67,7 @@ Exercise substitutions for common training injuries and limitations, allowing AI
 | Original Exercise | Substitution | Why It Works | Modifications |
 |------------------|-------------|--------------|---------------|
 | **Barbell squat** | Box squat | Depth control, reduced shear force | Box height adjustable, sit back onto box |
-| **Barbell squat** | Bulgarian split squat | Uncontrolled, less bilateral load | Bodyweight or light dumbbells, front foot elevated reduces knee focus |
+| **Barbell squat** | Bulgarian split squat | Unilateral, less bilateral load | Bodyweight or light dumbbells, front foot elevated reduces knee focus |
 | **Barbell squat** | Leg press | Machine-controlled path | Foot position high for glutes, low for quads |
 | **Leg extension** | Sitting leg curl | Machine-based, reduced shear | Adjust pad, controlled eccentric |
 | **Leg press** (knee pain) | Wall sit | Isometric, no movement pain | 60-90 second holds, build tolerance |
@@ -124,7 +126,7 @@ Exercise substitutions for common training injuries and limitations, allowing AI
 | **Hip thrust** | Glute bridge (floor) | Similar muscle activation, floor-based | Same muscle activation, less hip mobility required |
 | **Squat** | Goblet squat | More upright torso, counterbalance | Hold weight at chest, helps depth control |
 
-### **FAI (Femoroacetabular Impingement)**
+## **FAI (Femoroacetabular Impingement)**
 
 | Avoid | Substitute | Rationale |
 |-------|------------|-----------|
@@ -143,7 +145,7 @@ Exercise substitutions for common training injuries and limitations, allowing AI
 | **Squat** | Split squat | Unilateral, can adjust stance | Wider stance reduces ankle demand |
 | **Calf raise** | Seated calf raise | Reduced ankle range if standing painful | Machine or seated with dumbbell on knees |
 
-### **Plantar Fasciitis**
+## **Plantar Fasciitis**
 
 | Avoid/Modify | Substitute | Rationale |
 |-------------|------------|-----------|
@@ -224,6 +226,25 @@ Exercise substitutions for common training injuries and limitations, allowing AI
 | **Wall sit** | 3 × 30-45s | Isometric, controlled |
 | **Cycling (moderate)** | 15-20 min | Non-impact cardio finisher |
 | **Calf raises** | 3 × 15-20 | Standing or seated |
+
+---
+
+## **⚠️ Safety Warnings**
+
+**SEE A DOCTOR OR PHYSIOATHERAPIST IF:**
+- You have sharp or persistent joint pain that doesn't improve within 48 hours
+- You have a diagnosed injury (herniated disc, torn ligament, etc.)
+- You experience numbness, tingling, or swelling along with exercise pain
+- Pain radiates down your arms or legs
+- You've had recent surgery or trauma to the area
+
+**DO NOT:**
+- Ignore sharp or worsening pain during exercise
+- Continue exercise that causes joint pain (muscle fatigue is different from joint pain)
+- Use exercise substitutions as a substitute for professional medical advice
+- Modify routines without considering your individual health circumstances
+
+**REMEMBER:** These substitutions are educational references only. Individual responses vary. Always prioritize your health and consult qualified professionals for personalized advice.
 
 ---
 

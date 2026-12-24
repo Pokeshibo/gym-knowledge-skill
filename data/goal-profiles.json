@@ -26,8 +26,8 @@
         "meal_frequency": "3_to_4_meals_spaced_3_to_4_hours_apart"
       },
       "sample_weekly_structure": {
-        "training_days": 4_to_5,
-        "rest_days": 2_to_3,
+        "training_days": "4_to_5",
+        "rest_days": "2_to_3",
         "deload_week": "every_8_to_12_weeks"
       }
     },
@@ -92,7 +92,7 @@
         "fiber": "25_to_35g_daily"
       },
       "sample_weekly_structure": {
-        "training_days": 3_to_5,
+        "training_days": "3_to_5",
         "cardio_sessions": "2_to_3_sessions_20_to_40_minutes",
         "deload_week": "every_8_to_12_weeks_or_when_energy_very_low"
       }
@@ -156,7 +156,7 @@
         "electrolytes": "sodium_potassium_magnesium_for_heavy_sweaters"
       },
       "sample_weekly_structure": {
-        "gym_days": 2_to_4,
+        "gym_days": "2_to_4",
         "sport_practices": "varies_by_sport",
         "plyometrics": "2_to_3x_per_week_low_volume",
         "deload": "in_season_maintain_off_season_build"
