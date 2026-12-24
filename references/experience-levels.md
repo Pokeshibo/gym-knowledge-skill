@@ -64,7 +64,7 @@ Friday: Full Body (same or slight variations)
 - Use full-range motion (within your mobility)
 - Train consistently (showing up matters more than perfect workouts)
 - Ask for form feedback (coach, video, AI assistant)
-- Eat adequate protein (1.6-2.0g/kg) for recovery
+- Eat adequate protein (see `references/recovery-best-practices.md`) for recovery
 - Prioritize 7-8 hours sleep
 
 **DON'T:**
@@ -95,7 +95,7 @@ Friday: Full Body (same or slight variations)
 | **Sets per exercise** | 3-4 work sets per exercise |
 | **Repetitions per set** | 6-12 (hypertrophy) or 3-5 (strength blocks) |
 | **Rest intervals** | 60-120 seconds (hypertrophy), 2-3 min (strength) |
-| **Progressive overload** | Weekly small increases, deload every 6-8 weeks |
+| **Progressive overload** | Weekly small increases, deload every 8 weeks (see `references/recovery-best-practices.md`) |
 | **RPE target** | 7-8 on working sets, auto-regulate based on daily readiness |
 | **Training split** | Upper/Lower 4x/week or PPL 3x/week (one cycle) |
 | **Exercise mastery** | Good form on compounds, can troubleshoot common faults |
@@ -133,7 +133,7 @@ Weekend: Rest
 | **Double progression** | Stay at same weight until you can complete all sets/reps at target RPE, then increase weight | Most common, sustainable for intermediates |
 | **Triple progression** | Complete prescribed reps 3 sessions in a row, then increase weight | When double progression stalls |
 | **Autoregulation (RPE)** | Adjust weight based on daily readiness (RPE 7-8 target) | When life stress, sleep, nutrition vary |
-| **Intermediate deload** | Every 6-8 weeks, reduce volume 50% | When accumulated fatigue present |
+| **Deload** | Every 8 weeks, reduce volume 50% (see `references/recovery-best-practices.md`) | Scheduled, or sooner if fatigue signs appear |
 
 ### **Intermediate Periodization Example (8-Week Cycles)**
 
@@ -142,22 +142,22 @@ Weekend: Rest
 | **Transition** | Week 1 | Deload/assessment | Reduced from previous | Light |
 | **Hypertrophy Build** | Weeks 2-5 | Muscle building | Increasing | 65-75% 1RM |
 | **Intensity Peak** | Weeks 6-7 | Strength focus | Slight reduction | 75-85% 1RM |
-| **Deload/Recovery** | Week 8 | Reset, recover | Significant reduction | 50-60% 1RM |
+| **Deload/Recovery** | Week 8 | Reset, recover (canonical deload: `references/recovery-best-practices.md`) | Significant reduction | 50-60% 1RM |
 
 ### **Intermediate Goal-Specific Guidance**
 
 | Goal | Intermediate Approach |
 |------|----------------------|
-| **Hypertrophy** | Upper/Lower 4x/week, 10-15 sets/muscle/week, 6-12 reps, progressive overload |
-| **Strength** | Upper/Lower or specialized, 5-8 sets/muscle/week, 3-5 reps, 80-85% 1RM, linear progression blocks |
-| **Fat Loss** | Upper/Lower 4x/week + 2-3x cardio, moderate calorie deficit, higher protein (2.0-2.5g/kg) |
-| **Recomposition** | Upper/Lower 3-4x/week, maintenance calories or slight deficit, very high protein (2.5-3.0g/kg) |
+| **Hypertrophy** | Upper/Lower 4x/week, weekly sets per `references/principles.md`, 6-12 reps, progressive overload |
+| **Strength** | Upper/Lower or specialized, weekly sets per `references/principles.md`, 3-5 reps, 80-85% 1RM, linear progression blocks |
+| **Fat Loss** | Upper/Lower 4x/week + 2-3x cardio, moderate calorie deficit, protein per `references/recovery-best-practices.md` |
+| **Recomposition** | Upper/Lower 3-4x/week, maintenance calories or slight deficit, protein per `references/recovery-best-practices.md` |
 
 ### **Intermediate Common Plateaus & Solutions**
 
 | Plateau | Solution | Timeline |
 |---------|----------|----------|
-| **Strength stalls on main lifts** | Deload week, then triple progression, or switch assistance exercises | 1-2 weeks deload, reassess |
+| **Strength stalls on main lifts** | Deload (see `references/recovery-best-practices.md`), then triple progression, or switch assistance exercises | 1-2 weeks deload, reassess |
 | **Muscle growth stalls** | Increase volume 10-15%, add 1-2 sets per muscle, improve mind-muscle connection | 3-4 weeks reassess |
 | **Fat loss stalls** | Reassess calorie intake, increase activity slightly, diet adherence check | 2-3 weeks reassess |
 | **Joint pain/niggles** | Form check, mobility work, substitution exercises, deload | Address root cause, may take 4-6 weeks |
@@ -166,7 +166,7 @@ Weekend: Rest
 
 **DO:**
 - Use autoregulation (RPE) based on daily feelings
-- Deload proactively every 6-8 weeks
+- Deload proactively every 8 weeks (see `references/recovery-best-practices.md`)
 - Track workouts (logbook or app)
 - Address weak points intentionally
 - Balance training with life stress (work, family, etc.)
@@ -250,14 +250,14 @@ Sunday: Rest or active recovery
 | **Drop sets** | After final set, reduce weight 50%, continue to failure | High metabolic demand, use on accessories |
 | **Competition-style 1RM** | Test 1RM every 8-12 weeks with proper warm-up/safety | Moderate risk, provides feedback for programming |
 | **Velocity-based training** | Use bar speed to auto-regulate (fast = increase weight, slow = decrease) | High tech, requires VBT equipment |
-| **Advanced deload** | Every 4-6 weeks, more aggressive volume reduction | Necessary for high-volume advanced trainees |
+| **Advanced deload** | Every 8 weeks (see `references/recovery-best-practices.md`), or sooner if 2+ fatigue signs appear | Necessary for high-volume advanced trainees |
 
 ### **Advanced Periodization (Block Structure)**
 
 | Block | Duration | Focus | Volume | Intensity | Example |
 |-------|----------|-------|--------|-----------|---------|
 | **Anatomical Adaptation** | Weeks 1-2 | Technique, mobility, prep | Moderate | 50-60% 1RM | Light weights, high focus on form |
-| **Hypertrophy** | Weeks 3-6 | Muscle building | High | 65-75% 1RM | 10-15 sets/muscle/week |
+| **Hypertrophy** | Weeks 3-6 | Muscle building | High | 65-75% 1RM | See `references/principles.md` |
 | **Strength** | Weeks 7-9 | Heavy loading | Moderate | 80-90% 1RM | 3-5 sets, 3-5 reps |
 | **Power/Peak** | Weeks 10-11 | Explosive, tapering | Low-Moderate | 70-80% 1RM | Speed work, reduced volume |
 | **Deload** | Week 12 | Recovery, reset | Very low | 40-50% 1RM | 50% normal volume |
@@ -266,19 +266,19 @@ Sunday: Rest or active recovery
 
 | Goal | Advanced Approach |
 |------|-------------------|
-| **Hypertrophy** | PPL 5-6x/week, 15-20+ sets/muscle/week, periodized volume/intensity, advanced techniques (drop sets, rest-pause, controlled failure) |
+| **Hypertrophy** | PPL 5-6x/week, weekly sets per `references/principles.md`, periodized volume/intensity, advanced techniques (drop sets, rest-pause, controlled failure) |
 | **Strength** | 5/3/1 or conjugate-style, max effort days, dynamic effort days, periodized intensity, specialized assistance for weak points |
 | **Competition Powerlifting** | Squat/deadlift/bench focus, 12-16 week peaking cycles, deloads built-in, nutrition optimized for weight class |
 | **Physique/Aesthetics** | PPL or bro-split 5-6x/week, high volume, exercise variety, periodized nutrition (bulk/cut cycles) |
-| **Recomp/Body Transformation** | Careful calorie cycling, very high protein, training to maintain strength while in deficit, strategic refeed days |
+| **Recomp/Body Transformation** | Careful calorie cycling, protein per `references/recovery-best-practices.md`, training to maintain strength while in deficit, strategic refeed days |
 
 ### **Advanced Common Challenges & Solutions**
 
 | Challenge | Solution | Timeline |
 |-----------|----------|----------|
-| **Plateau after 1+ years** | Structural deload, switch programming style (e.g., from linear to undulating), deload + deload new personal records | 2-4 weeks to see change |
-| **Chronic fatigue/overtraining** | Extended deload (2 weeks), reassess life stress, deload nutrition/sleep, possibly take 1 week complete rest | 1-2 weeks minimum, may need months |
-| **Strength stalling** | Deload, deload new weights, exercise substitution, technique refinement, check recovery (sleep, nutrition, stress) | Varies, typically 3-8 weeks |
+| **Plateau after 1+ years** | Structural deload, switch programming style (e.g., from linear to undulating), then retest and set new personal records | 2-4 weeks to see change |
+| **Chronic fatigue/overtraining** | Extended deload (2 weeks), reassess life stress, nutrition and sleep, possibly take 1 week complete rest | 1-2 weeks minimum, may need months |
+| **Strength stalling** | Deload, recalibrate working weights, exercise substitution, technique refinement, check recovery (sleep, nutrition, stress) | Varies, typically 3-8 weeks |
 | **Imbalances (one side stronger)** | Unilateral work focus, stronger side doesn't dictate weight for weaker, accessory work for lagging | 8-12 weeks to improve |
 | **Joint pain accumulating** | Deload, form check, mobility work, substitution exercises, consider structural issues (medical consult) | Varies, may need permanent modification |
 

@@ -4,21 +4,25 @@ A comprehensive, indexed knowledge base for gym/workout questions that AI assist
 
 ## 📚 What This Skill Provides
 
-This skill gives AI assistants access to a structured, searchable gym knowledge base covering:
-
 - **Workout day splitting strategies** (Full Body, Upper/Lower, PPL, Bro-Split, hybrids)
 - **Exercise databases** with muscles targeted, proper form, and variations
-- **Training principles** (progressive overload, periodization, autoregulation)
+- **Home and dumbbell-only workouts** (bodyweight, dumbbells only, minimal home equipment)
+- **Training principles** (canonical weekly sets, progressive overload, periodization, autoregulation)
 - **Goal-specific routines** (strength, hypertrophy, fat loss, maintenance, athletic performance)
-- **Recovery and best practices** (nutrition, sleep, deloads, injury prevention)
+- **Recovery and best practices** (canonical protein ranges including Indian/vegetarian sources, sleep, deloads, injury prevention)
 - **Experience-level guidance** (beginner, intermediate, advanced)
 
 ## 🔍 How AI Assistants Can Use This Skill
+
+Before giving a plan, ask about **experience, training days, equipment, goal, and injuries** — skipping anything the user already answered.
+
+Stop and refer to a doctor for chest pain, fainting, numbness, severe shortness of breath, or sharp/worsening joint pain. Add cautions for pregnancy, teenagers, and heart conditions.
 
 ### **Query Examples**
 
 > "I can train 4 days/week, I'm intermediate, goal is hypertrophy - what split should I use?"
 > "What are the best compound exercises for chest development with proper form?"
+> "I only have dumbbells at home - what routine should I follow?"
 > "Design a beginner full-body routine 3 days/week with 45-minute sessions"
 > "How should I structure progressive overload for deadlifts?"
 > "I have a shoulder injury - what exercises should I avoid and substitute?"
@@ -29,70 +33,64 @@ This skill gives AI assistants access to a structured, searchable gym knowledge 
 |----------|-----------------|
 | **Splitting** | "4 days/week intermediate hypertrophy split", "upper lower vs push pull legs for natural trainees" |
 | **Exercises** | "best quad exercises for knee health", "proper squat depth and form cues", "dumbbell vs barbell row comparison" |
+| **Home / dumbbells** | "bodyweight-only routine", "dumbbell-only upper/lower plan", "no gym workout" |
 | **Programming** | "5x5 intermediate routine", "German Volume Training structure", "PPL weekly progression" |
-| **Nutrition/Recovery** | "protein intake for muscle gain", "deload week schedule", "sleep optimization for lifters" |
+| **Nutrition/Recovery** | "protein intake for muscle gain", "Indian vegetarian protein sources", "deload week schedule" |
 | **Injury/Rehab** | "exercises for rotator cuff rehab", "squat alternatives for back pain", "warm-up routines for lifting" |
 
 ## 📁 Skill Structure
 
 ```
 gym-knowledge/
-├── SKILL.md                    # This file - skill description and usage (short: when to use, safety, which reference)
-├── README.md                   # This file - overview, structure, and detailed prompt template
-├── references/                 # Indexed knowledge base (never edit these directly)
-│   ├── splitting-guide.md      # Workout split selection matrix and guides
-│   ├── exercise-database.md    # Curated exercise database with form guides
-│   ├── principles.md           # Training principles and methodologies
-│   ├── goal-guides.md          # Goal-specific programming guides
-│   ├── recovery-best-practices.md  # Nutrition, sleep, recovery protocols
-│   ├── injury-substitutions.md # Exercise substitutions for common injuries
-│   ├── experience-levels.md    # Beginner/intermediate/advanced progressions
-│   └── prompt-template.md      # Standardized prompt format for AI queries
-├── data/                       # Structured data files (JSON, CSV)
-│   ├── exercise-catalog.json   # Machine-readable exercise database
-│   ├── split-matrix.json       # Split selection lookup table
-│   └── goal-profiles.json      # Goal-based routine profiles
-└── tools/                      # Query/utility scripts (optional)
+├── SKILL.md                        # Short skill entry: when to use, intake questions, safety, which reference to read
+├── README.md                       # This file - overview, structure, and detailed prompt template
+├── references/                     # Indexed knowledge base
+│   ├── splitting-guide.md          # Workout split selection matrix and guides
+│   ├── exercise-database.md        # Curated exercise database with form guides
+│   ├── home-and-dumbbell-workouts.md  # Bodyweight and dumbbell-only routines
+│   ├── principles.md               # CANONICAL weekly sets, progressive overload, periodization, RPE
+│   ├── goal-guides.md              # Goal-specific programming guides
+│   ├── recovery-best-practices.md  # CANONICAL protein, deload frequency, sleep, recovery protocols
+│   ├── injury-substitutions.md     # Exercise substitutions for common injuries + red flags
+│   └── experience-levels.md        # Beginner/intermediate/advanced progressions
+└── data/                           # Structured data files (JSON)
+    ├── exercise-catalog.json       # Machine-readable exercise database
+    ├── split-matrix.json           # Split selection lookup table
+    └── goal-profiles.json          # Goal-based routine profiles (points to canonical reference files)
 ```
+
+**Canonical numbers:** Protein ranges and deload frequency live only in `references/recovery-best-practices.md`; weekly sets per muscle live only in `references/principles.md`. All other files point there.
 
 ## 📄 **Standardized Prompt Template (Complete)**
 
 Copy this prompt and give it to any AI assistant for consistent, high-quality answers:
 
 ```
-You are a fitness expert with access to a comprehensive Gym Knowledge Skill. The knowledge base covers six major categories:
+You are a fitness expert with access to a comprehensive Gym Knowledge Skill. The knowledge base covers seven categories:
 
-1. WORKOUT SPLITTING - Selection matrix matching splits to training days, experience, and goals. Sample weekly schedules for each split type. Progression strategies and auto-regulation tips.
+1. WORKOUT SPLITTING - Selection matrix matching splits to training days, experience, and goals. Sample weekly schedules.
+2. EXERCISE DATABASE - Primary/secondary muscles targeted, proper form cues, common mistakes, equipment, rep ranges, variations.
+3. HOME AND DUMBBELL-ONLY WORKOUTS - Bodyweight, dumbbell-only, and minimal-equipment routines.
+4. TRAINING PRINCIPLES (canonical weekly sets, progressive overload, periodization, RPE) - See references/principles.md.
+5. GOAL-SPECIFIC PROGRAMMING - Hypertrophy, strength, fat loss, maintenance, athletic performance.
+6. RECOVERY AND NUTRITION (canonical protein ranges including Indian/vegetarian sources, deload frequency, sleep) - See references/recovery-best-practices.md.
+7. EXPERIENCE LEVEL AND INJURY SUBSTITUTIONS - Beginner/intermediate/advanced guidance; safe substitutions and red flags.
 
-2. EXERCISE DATABASE - Curated exercise database with primary/secondary muscles targeted, proper form cues, common mistakes, equipment requirements, difficulty levels, rep ranges, and variations (barbell, dumbbell, machine, bodyweight).
+FIRST: Ask about experience, training days, equipment, goal, and injuries — skipping anything the user already answered.
 
-3. TRAINING PRINCIPLES - Progressive overload methods (weight, reps, sets, rest, frequency). Periodization models (linear, undulating, block). RPE and auto-regulation guidelines. Volume guidelines (sets per muscle per week by goal). Intensity zones (%1RM by rep range).
+SAFETY: Stop and refer to a doctor or emergency services for chest pain, fainting, numbness, severe shortness of breath, or sharp/worsening joint pain. Add cautions for pregnancy, teenagers, and heart conditions before giving a plan. Never use substitutions in place of medical advice.
 
-4. GOAL-SPECIFIC PROGRAMMING - Hypertrophy (10-20 sets/muscle/week, 6-12 reps, 65-80% 1RM). Strength (5-8 sets/muscle/week, 1-6 reps, 80-100% 1RM). Fat loss (maintain muscle in deficit, moderate-high volume, 30-60s rest). Maintenance (3-8 sets/muscle/week, sustainable volume). Athletic performance (sport-specific, power development).
+CANONICAL NUMBERS: Do not invent conflicting protein, weekly set, or deload numbers. Use references/recovery-best-practices.md for protein and deload frequency, and references/principles.md for weekly sets.
 
-5. RECOVERY BEST PRACTICES - Sleep optimization (7-9 hours, hygiene, tracking). Nutrition (protein 1.6-2.5g/kg, carb timing, hydration 35ml/kg). Deload protocols (every 8-12 weeks, 50% volume reduction). Active recovery (light cardio, foam rolling, stretching). Injury prevention (warm-up, mobility, form cues).
-
-6. EXPERIENCE LEVEL GUIDANCE - Beginner (0-6 months): 3 days/week full body, form focus, newbie gains. Intermediate (6-18 months): 4-5 days/week upper/lower or PPL, progressive overload, deload every 6-8 weeks. Advanced (18+ months): 5-6 days/week specialized splits, advanced progression methods, block periodization.
-
-Please provide a comprehensive answer addressing ALL of the following for the user's specific situation:
-
-A) OPTIMAL SPLIT: Based on their training days/week, experience level, and primary goal, what is the best workout split?
-
-B) SAMPLE WEEKLY SCHEDULE: Provide a concrete 7-day schedule showing which days train which muscle groups, with rest/active recovery days clearly marked.
-
-C) EXERCISE SELECTION: Recommend specific exercises for their goal and experience level, including form cues and rep ranges.
-
-D) PROGRESSION STRATEGY: How should they progress over the first 4-8 weeks? Include progressive overload methods (double progression, autoregulation, deload timing).
-
-E) RECOVERY RECOMMENDATIONS: Sleep, nutrition (protein intake), deload schedule, any injury considerations or exercise modifications needed.
-
-F) KEY CONSIDERATIONS/WARNINGS: Any red flags, form priorities, or important notes specific to their situation.
-
-G) BEGINNER MODIFICATIONS: If beginner, what should they focus on first? If intermediate/advanced, what advanced considerations apply?
-
-H) TIMELINE EXPECTATIONS: Realistic timeframe for seeing results (strength vs muscle vs fat loss adaptations).
-
----
+Then provide:
+A) OPTIMAL SPLIT or routine for their situation (including home/dumbbell options if relevant)
+B) SAMPLE WEEKLY SCHEDULE
+C) EXERCISE SELECTION with form cues and rep ranges
+D) PROGRESSION STRATEGY (double progression, autoregulation, deload timing)
+E) RECOVERY RECOMMENDATIONS (sleep, protein, deload schedule, any modifications)
+F) KEY CONSIDERATIONS/WARNINGS (red flags, form priorities)
+G) LEVEL MODIFICATIONS (beginner/intermediate/advanced)
+H) TIMELINE EXPECTATIONS
 
 User's specific situation and question: [PASTE USER'S ACTUAL QUESTION HERE]
 ```
@@ -119,6 +117,7 @@ Please answer with:
 - Modified upper body routine
 - Form cues for substitutions
 - When to return to original exercise
+- A reminder to see a doctor or physiotherapist if pain persists
 ```
 
 ### **Variation 3: Goal-Specific**
@@ -129,7 +128,7 @@ Please answer with:
 - Optimal split for fat loss + muscle retention
 - Sample 4-day schedule
 - Exercise selection and rep ranges
-- Nutrition guidelines (protein, calorie deficit)
+- Nutrition guidelines (protein from references/recovery-best-practices.md, calorie deficit)
 - Cardio recommendations
 - Progression/maintenance strategy
 ```
@@ -142,9 +141,9 @@ Please include:
 - Training split and rationale
 - Weekly schedule (which days which muscle groups)
 - Exercise list with sets, reps, RPE targets for each week
-- Progressive overload plan across 12 weeks
-- Deload weeks placement
-- Goal-specific focus (as specified by user below)
+- Progressive overload plan across 12 weeks (references/principles.md)
+- Deload placement (references/recovery-best-practices.md)
+- Goal-specific focus
 - Recovery recommendations
 - Expected adaptations timeline
 
@@ -153,37 +152,28 @@ User's goal specification: [WHAT IS THEIR GOAL: hypertrophy/strength/fat loss/ma
 
 ## **Query Routing Guide for AI Assistants**
 
-| User Question Keywords | Route To Knowledge Area | Key Reference Files |
-|------------------------|------------------------|---------------------|
-| "split", "days per week", "schedule", "upper lower", "PPL" | splitting-guide.md | splitting-guide.md |
-| "exercise", "form", "technique", "which exercise", "muscle target" | exercise-database.md | exercise-database.md |
-| "progressive overload", "RPE", "sets per week", "periodization" | principles.md | principles.md |
-| "hypertrophy", "strength", "fat loss", "gain muscle", "recomposition" | goal-guides.md | goal-guides.md |
-| "sleep", "protein", "deload", "recovery", "injury" | recovery-best-practices.md | recovery-best-practices.md |
-| "beginner", "intermediate", "advanced", "how long", "new to gym" | experience-levels.md | experience-levels.md |
-| "shoulder pain", "knee pain", "back injury", "substitute", "modify" | injury-substitutions.md | injury-substitutions.md |
+| User Question Keywords | Read This File |
+|------------------------|----------------|
+| "split", "days per week", "schedule", "upper lower", "PPL" | `references/splitting-guide.md` |
+| "exercise", "form", "technique", "muscle target" | `references/exercise-database.md` |
+| "home", "no gym", "dumbbells only", "bodyweight" | `references/home-and-dumbbell-workouts.md` |
+| "progressive overload", "RPE", "sets per week", "periodization" | `references/principles.md` |
+| "hypertrophy", "strength", "fat loss", "recomposition" | `references/goal-guides.md` |
+| "sleep", "protein", "deload", "recovery", "Indian", "vegetarian" | `references/recovery-best-practices.md` |
+| "beginner", "intermediate", "advanced", "new to gym" | `references/experience-levels.md` |
+| "shoulder pain", "knee pain", "back injury", "substitute", "red flags" | `references/injury-substitutions.md` |
 
 ## **AI Response Quality Checklist**
 
 **Must include in response (checklist):**
-- [] User's situation acknowledged (training days, experience, goal)
-- [] Specific, actionable answer provided
-- [] Relevant knowledge from indexed base referenced
-- [] Split recommendation with rationale
-- [] Sample schedule provided
-- [] Exercise selection with form cues
-- [] Progression strategy outlined
-- [] Recovery/nutrition recommendations included
-- [] Any warnings/modifications for their situation
+- [] Asked about missing experience, training days, equipment, goal, injuries (skipped what was answered)
+- [] Safety red flags and special-population cautions respected
+- [] Canonical numbers used from `references/principles.md` and `references/recovery-best-practices.md`
+- [] Relevant reference file(s) consulted
+- [] Split/routine recommendation with rationale
+- [] Sample schedule and exercise selection with form cues
+- [] Progression strategy and recovery recommendations
 - [] Realistic timeline expectations
-- [] Beginner/intermediate/advanced considerations addressed
-
-**Optional but valuable:**
-- [] Personal preference considerations (equipment access, training location)
-- [] Optional advanced techniques if appropriate
-- [] Tracking suggestions (workout log, RPE monitoring)
-- [] When to reassess/change approach
-- [] Additional resources if user wants to dive deeper
 
 ## 🛡️ Security
 
@@ -195,10 +185,10 @@ User's goal specification: [WHAT IS THEIR GOAL: hypertrophy/strength/fat loss/ma
 - **Exercise descriptions and form cues**: Educational reference only
 - **All knowledge**: Based on established fitness literature and expert consensus
 
-**Medical disclaimer**: Consult healthcare provider before starting any new exercise program.
+**Medical disclaimer**: Consult a healthcare provider before starting any new exercise program. Stop and seek emergency care for chest pain, fainting, numbness, or severe shortness of breath.
 
 ## 🤝 Contributions
 
-Contributions welcome: New exercise entries, additional splitting scenarios, goal-specific routines, injury substitution additions, improved organization.
+Contributions welcome: New exercise entries, home/dumbbell routines, Indian/vegetarian protein sources, injury substitution additions, improved organization.
 
 *Last updated: 2026.*

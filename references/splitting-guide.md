@@ -84,20 +84,17 @@ Weeks 1-4: Upper/Lower 4x/week
 Weeks 5-8: Upper/Lower 5x/week (add accessory day)
 Weeks 9-12: PPL 5x/week
 Weeks 13-16: PPL 6x/week
-Week 17+: Deload or reassess
+Week 17+: Deload or reassess (deload frequency: `references/recovery-best-practices.md`)
 ```
 
 ### **Auto-Regulation (RPE-based)**
 - **RPE 7-8**: Good for working sets (2-3 reps in reserve)
-- **RPE 9-10**: Only on top sets or deload weeks
+- **RPE 9-10**: Only on top sets (deload weeks use RPE 7 or lower; see `references/recovery-best-practices.md`)
 - Adjust weight based on daily readiness
 - Track performance weekly
 
 ### **Deload Weeks**
-- Every 8-12 weeks of training
-- Reduce volume by 50% (fewer sets/less weight)
-- Maintain intensity (weight on bar) or reduce proportionally
-- 1 week recovery, then resume normal training
+Follow the canonical deload rule in `references/recovery-best-practices.md` (every 8 weeks, reduce volume by 50% for 5-7 days, or sooner if fatigue signs appear).
 
 ## **Split Comparison Matrix**
 

@@ -18,7 +18,6 @@ Exercise substitutions for common training injuries and limitations, allowing AI
 | **Pull-ups** | Lat pulldown | Vertical pull, adjustable weight | Wide or narrow grip, focus on chest-to-bar |
 | **Pull-ups** | Assisted pull-up machine | Reduced bodyweight load | Set appropriate assistance weight |
 | **Dips** | Chest-supported row | Horizontal pull, no shoulder flexion beyond comfort | Adjust seat, chest against pad |
-| **Dips** | Bench dip (limited range) | Reduced range, less shoulder extension | Keep elbows <90°, don't go too deep |
 
 ### **Rotator Cuff-Specific Substitutions**
 
@@ -47,10 +46,17 @@ Exercise substitutions for common training injuries and limitations, allowing AI
 
 ### **Specific Back Injury Protocols**
 
-**Herniated Disc/Cervical Issues**:
-- Avoid: Overhead pressing, sit-ups, toe touches
-- Substitute: Wall slides, bird-dog, pelvic tilts
-- Focus: Core stability without spinal flexion
+**Herniated Disc (Lumbar / Lower Back)**:
+- Avoid: Heavy deadlifts and squats, sit-ups, toe touches, spinal flexion under load, high-impact movements
+- Substitute: Pelvic tilts, bird-dog, glute bridges, leg press within a pain-free range
+- Focus: Neutral spine, core stability without spinal flexion; get medical clearance before loading
+- **See a doctor or physiotherapist** — a herniated disc is a diagnosed injury, not a programming detail
+
+**Cervical Issues (Neck)**:
+- Avoid: Overhead pressing, shrugs under heavy load, head-forward positions, neck bridges, heavy back squats with bar on neck
+- Substitute: Landmine or light dumbbell floor press, wall slides, chin tucks (gentle, pain-free), band pull-aparts, chest-supported rows
+- Focus: Upright posture, scapular retraction, avoiding neck extension or compression
+- **See a doctor or physiotherapist** for neck pain, radiating symptoms, or numbness/tingling
 
 **Chronic Lower Back Stiffness**:
 - Avoid: Heavy deadlifts, squats below parallel if painful
@@ -98,7 +104,6 @@ Exercise substitutions for common training injuries and limitations, allowing AI
 | Original Exercise | Substitution | Why It Works | Modifications |
 |------------------|-------------|--------------|---------------|
 | **Barbell curl** | Dumbbell curl | Natural wrist position | Use neutral grip (palms facing each other) |
-| **Barbell curl** | Barbell with straps/blocks | Altered wrist angle | Reduce wrist extension required |
 | **Bench press** | Dumbbell bench press | Wrist can adjust to comfort | Keep wrists straight, not bent back |
 | **Bench press** | Machine chest press | Fixed handles, natural grip | Adjust seat/handles for comfort |
 | **Overhead press** | Dumbbell press | Wrist can track naturally | Keep wrists straight, not ulnar deviated |
@@ -177,7 +182,7 @@ Exercise substitutions for common training injuries and limitations, allowing AI
 - **Mobility work**: Improve ankle, hip, thoracic mobility
 - **Technique fix**: Video form, coach feedback, cue adjustments
 - **Prehab exercises**: Rotator cuff, glute activation, core stability
-- **Recovery optimization**: Sleep, nutrition, deload weeks may resolve issues
+- **Recovery optimization**: Sleep, nutrition, and deload weeks (see `references/recovery-best-practices.md`) may resolve issues
 
 ### **5. Track Substitutions**
 - Note what substitution was used and for how long
@@ -210,7 +215,7 @@ Exercise substitutions for common training injuries and limitations, allowing AI
 | **Leg press** | 3 × 10-12 | Machine-supported, back supported |
 | **Glute bridge** | 3 × 12-15 | Floor-based, glute-focused |
 | **Split squat (reduced range)** | 3 × 8/leg | Bodyweight or light dumbbells |
-| **Seated RDL** | 3 × 10-12 | Hip hinge, seated reduces lumbar load |
+| **Hip thrust** | 3 × 10-12 | Glute-focused, back supported on bench, less lumbar load |
 | **Calf raises** | 3 × 15-20 | Standing or seated |
 | **Plank** | 3 × 30-45s | Core, monitor back position |
 
@@ -231,12 +236,23 @@ Exercise substitutions for common training injuries and limitations, allowing AI
 
 ## **⚠️ Safety Warnings**
 
-**SEE A DOCTOR OR PHYSIOATHERAPIST IF:**
+**STOP IMMEDIATELY AND REFER TO A DOCTOR OR EMERGENCY SERVICES IF:**
+- **Chest pain, chest pressure, or pain spreading to the arm, jaw, neck, or back**
+- **Fainting, dizziness, or near-fainting during exercise**
+- **Numbness, tingling, or loss of sensation**
+- **Severe shortness of breath, irregular heartbeat, or palpitations**
+- **Sudden severe headache, confusion, or one-sided weakness**
+
+**SEE A DOCTOR OR PHYSIOTHERAPIST BEFORE TRAINING IF:**
+- You are pregnant or postpartum
+- You are a teenager / minor (supervision and age-appropriate loading required)
+- You have a heart condition, high blood pressure, diabetes, or another chronic medical condition
+- You have a diagnosed injury (herniated disc, torn ligament, etc.) or had recent surgery
+
+**SEE A DOCTOR OR PHYSIOTHERAPIST IF:**
 - You have sharp or persistent joint pain that doesn't improve within 48 hours
-- You have a diagnosed injury (herniated disc, torn ligament, etc.)
-- You experience numbness, tingling, or swelling along with exercise pain
+- You experience swelling along with exercise pain
 - Pain radiates down your arms or legs
-- You've had recent surgery or trauma to the area
 
 **DO NOT:**
 - Ignore sharp or worsening pain during exercise
@@ -248,4 +264,4 @@ Exercise substitutions for common training injuries and limitations, allowing AI
 
 ---
 
-**Reference for Gym Knowledge Skill**. For AI queries, use the prompt template in `SKILL.md`.
+**Reference for Gym Knowledge Skill**. Canonical nutrition, deload, and volume numbers are in `references/recovery-best-practices.md` and `references/principles.md`.

@@ -221,7 +221,7 @@ Curated exercise database with form guides, muscle targets, and programming info
 ### **For Hypertrophy (Muscle Growth)**
 1. **Primary lifts**: 3-5 compounds per session (squat, bench, row, overhead press, deadlift)
 2. **Accessory work**: 2-3 exercises per muscle group
-3. **Volume**: 10-20 sets per muscle group per week
+3. **Volume**: See canonical weekly sets in `references/principles.md`
 4. **Rep range**: 6-12 reps per set (optimal hypertrophy)
 5. **Rest**: 60-90 seconds between sets
 
@@ -260,3 +260,4 @@ Curated exercise database with form guides, muscle targets, and programming info
 ---
 
 **Reference for Gym Knowledge Skill**. For AI queries, use the prompt template in `SKILL.md`.
+**No gym access?** See `references/home-and-dumbbell-workouts.md` for bodyweight and dumbbell-only options.

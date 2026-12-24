@@ -24,7 +24,7 @@ The gradual increase of stress placed upon the body during exercise. The body ad
 
 - **Weekly progression**: Aim for small increases each week (micro-progression)
 - **Monthly progression**: Larger increases (5-10% weight or 2-4 reps)
-- **Long-term**: Periodization (deload weeks every 8-12 weeks)
+- **Long-term**: Periodization (deload every 8 weeks — see `references/recovery-best-practices.md`)
 - **Never sacrifice form** for weight/reps
 - **Deload when progress stalls** 2-3 consecutive workouts
 
@@ -206,7 +206,7 @@ Structured variation of training variables (volume, intensity, frequency) over t
 
 - **Week 1-2**: Establish baseline at RPE 7-8
 - **Week 3-4**: Increase weight 5% or add 1-2 reps at same weight
-- **Week 5-6**: Deload week (reduce 50% volume)
+- **Deload**: Every 8 weeks, reduce volume 50% (see `references/recovery-best-practices.md`)
 - **Repeat cycle**
 
 ## **Recovery Principles**
@@ -223,18 +223,14 @@ Structured variation of training variables (volume, intensity, frequency) over t
   - Consider magnesium supplement (350mg before bed)
 
 ### **Nutrition for Recovery**
-- **Protein intake**: 1.6-2.2g per kg bodyweight daily
+- **Protein intake**: See `references/recovery-best-practices.md` (canonical protein ranges by goal)
 - **Timing**: 20-40g protein within 2 hours post-workout
 - **Carbohydrates**: 3-5g per kg (hypertrophy), 2-3g per kg (fat loss)
 - **Fats**: 0.8-1g per kg (hormone support)
 - **Hydration**: 35ml per kg bodyweight daily + 500ml per hour exercise
 
 ### **Deload Weeks**
-- **When**: Every 8-12 weeks of consistent training
-- **What**: Reduce volume by 50% (fewer sets/less weight)
-- **Maintain**: Intensity (weight on bar) at ~60-70% 1RM, or reduce proportionally
-- **Duration**: 5-7 days of reduced training stress
-- **Benefit**: Reset CNS, prevent overtraining, supercompensation
+See `references/recovery-best-practices.md` for the canonical deload protocol (every 8 weeks, reduce volume by 50% for 5-7 days, or sooner if fatigue signs appear).
 
 ### **Active Recovery**
 - **Light cardio**: 20-30 minutes walking, cycling, swimming

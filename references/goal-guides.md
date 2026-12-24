@@ -23,7 +23,7 @@ Goal-specific programming guides for AI-assisted routine design and periodizatio
 
 | Variable | Hypertrophy Range | Rationale |
 |----------|------------------|-----------|
-| **Sets per muscle/week** | 10-20 sets | Optimal volume for growth without excessive fatigue |
+| **Sets per muscle/week** | See `references/principles.md` | Canonical weekly volume by goal and level |
 | **Repetitions per set** | 6-12 reps | Maximum mechanical tension + metabolic stress |
 | **Sets per exercise** | 3-4 sets | Enough volume for stimulus |
 | **Rest intervals** | 60-90 seconds | Balances metabolic stress and load capability |
@@ -82,7 +82,7 @@ Goal-specific programming guides for AI-assisted routine design and periodizatio
 
 ### **Hypertrophy Nutrition Guidelines**
 
-- **Protein**: 1.6-2.2g per kg bodyweight daily
+- **Protein**: See `references/recovery-best-practices.md` (canonical protein ranges by goal)
 - **Calorie surplus**: 3-5% above maintenance (200-500 kcal/day)
 - **Meal timing**: 3-4 meals spaced 3-4 hours apart
 - **Post-workout**: 20-40g protein + some carbs within 2 hours
@@ -112,7 +112,7 @@ Goal-specific programming guides for AI-assisted routine design and periodizatio
 |----------|---------------|-----------|
 | **Sets per exercise** | 3-5 sets | Enough volume for strength adaptation |
 | **Repetitions per set** | 1-6 reps (optimal 3-5) | Heavy load, CNS priority |
-| **Sets per muscle/week** | 5-8 sets | Minimum for strength, avoid excessive fatigue |
+| **Sets per muscle/week** | See `references/principles.md` | Canonical weekly volume by goal and level |
 | **Rest intervals** | 2-5 minutes | Full CNS recovery between heavy sets |
 | **Training frequency** | 2-3x/week per lift | Allows heavy loading each session |
 | **Intensity (% 1RM)** | 80-100% | Heavy loads for strength development |
@@ -137,7 +137,7 @@ Goal-specific programming guides for AI-assisted routine design and periodizatio
 - **Week 1**: 3 × 5 reps (deload-light)
 - **Week 2**: 3 × 3 reps (moderate)
 - **Week 3**: 3 × 1 rep (heavy)
-- **Week 4**: Deload (50-60% weights)
+- **Week 4**: Program deload (50-60% weights) — general deload rule: `references/recovery-best-practices.md`
 
 **Main Lifts**: Squat, Bench, Deadlift, Overhead Press
 
@@ -159,7 +159,7 @@ Goal-specific programming guides for AI-assisted routine design and periodizatio
 - **Primary method**: Increase weight on bar (double progression)
 - **Triple progression**: Stay at same weight until all sets/reps completed at target RPE
 - **Test 1RM**: Every 8-12 weeks, or at end of each mesocycle
-- **Deload**: Every 4-6 weeks (deload week in 5/3/1 structure)
+- **Deload**: Every 8 weeks per `references/recovery-best-practices.md` (5/3/1 has its own 4-week cycle with week 4 as a deload)
 
 ### **Exercise Selection for Strength**
 
@@ -177,7 +177,7 @@ Goal-specific programming guides for AI-assisted routine design and periodizatio
 
 ### **Strength Nutrition Guidelines**
 
-- **Protein**: 1.6-2.0g per kg bodyweight daily (slightly lower than hypertrophy)
+- **Protein**: See `references/recovery-best-practices.md` (canonical protein ranges by goal)
 - **Calories**: Maintain or slight surplus (5% above maintenance)
 - **Carb timing**: Around workouts for energy performance
 - **Creatine**: 5g daily (well-researched for strength)
@@ -205,7 +205,7 @@ Goal-specific programming guides for AI-assisted routine design and periodizatio
 
 | Variable | Fat Loss Range | Rationale |
 |----------|----------------|-----------|
-| **Sets per muscle/week** | 10-15 sets | Maintain muscle, moderate volume |
+| **Sets per muscle/week** | See `references/principles.md` | Canonical weekly volume by goal and level |
 | **Repetitions per set** | 8-15 reps | Higher reps, shorter rest = more metabolic |
 | **Rest intervals** | 30-60 seconds | Keep heart rate elevated, more calorie burn |
 | **Training frequency** | 3-5x/week | Enough to maintain muscle, calorie deficit |
@@ -267,7 +267,7 @@ Goal-specific programming guides for AI-assisted routine design and periodizatio
 ### **Fat Loss Nutrition Guidelines**
 
 - **Calorie deficit**: 300-500 kcal below maintenance daily
-- **Protein**: 2.0-2.5g per kg bodyweight (higher to preserve muscle)
+- **Protein**: See `references/recovery-best-practices.md` (canonical protein ranges by goal)
 - **Carb cycling**: Higher carbs on training days, lower on rest days
 - **Protein timing**: 20-40g every 3-4 hours, especially around workouts
 - **Hydration**: Essential for fat metabolism, 3-4L water daily
@@ -277,7 +277,7 @@ Goal-specific programming guides for AI-assisted routine design and periodizatio
 **Refeed Day (weekly or bi-weekly)**:
 - Increase carbs to maintenance or slight surplus
 - One day per week helps leptin levels, adherence
-- Keep protein high (2+g/kg), limit fat
+- Keep protein high (see `references/recovery-best-practices.md`), limit fat
 
 ### **Body Recomposition (Simultaneous Muscle Gain + Fat Loss)**
 
@@ -293,19 +293,19 @@ Goal-specific programming guides for AI-assisted routine design and periodizatio
 
 **Recomposition Protocol**:
 - **Calorie**: Maintenance or very slight deficit (100-200 kcal)
-- **Protein**: 2.2-3.0g per kg bodyweight (very high)
+- **Protein**: See `references/recovery-best-practices.md` (recomposition range; never higher than the fat loss range)
 - **Training**: Maintain strength weights 3-4x/week
 - **Cardio**: 2-3x/week moderate (150 minutes total)
 - **Timeline**: Slow progress, 4-8 weeks to see changes
 
 ### **Sample Recomposition Routine (Upper/Lower 4x/week)**
 
-**Nutrition**: Maintenance calories, 2.5g protein/kg
+**Nutrition**: Maintenance calories; protein per `references/recovery-best-practices.md`
 **Training**: Upper/Lower, focus on maintaining weights
 
 **Priority**:
 1. Maintain strength numbers (don't expect to increase)
-2. Adequate protein (distributed 3-5x/day)
+2. Adequate protein (see `references/recovery-best-practices.md`, distributed 3-5x/day)
 3. Sleep 7-8 hours nightly
 4. 2-3x/week cardio (not excessive to avoid hunger/calorie increase)
 5. Patience: Recomposition is slow, 1-2kg muscle/year max
@@ -332,7 +332,7 @@ Goal-specific programming guides for AI-assisted routine design and periodizatio
 
 | Variable | Maintenance Range | Rationale |
 |----------|------------------|-----------|
-| **Sets per muscle/week** | 3-8 sets | Minimum to maintain adaptation |
+| **Sets per muscle/week** | See `references/principles.md` | Canonical weekly volume by goal and level |
 | **Repetitions per set** | 8-12 reps | Maintain muscle without excessive volume |
 | **Sets per exercise** | 2-3 sets | Enough stimulus, time-efficient |
 | **Rest intervals** | 60-90 seconds | Balanced recovery |
@@ -364,7 +364,7 @@ Goal-specific programming guides for AI-assisted routine design and periodizatio
 ### **Maintenance Nutrition**
 
 - **Calories**: At maintenance level (neither surplus nor deficit)
-- **Protein**: 1.6-2.0g per kg bodyweight (prevents muscle loss)
+- **Protein**: See `references/recovery-best-practices.md` (canonical protein ranges by goal)
 - **Carbohydrates**: Adjust based on activity level
 - **Fat**: 0.8-1.0g per kg bodyweight (hormone support)
 - **Sustainability**: Find eating pattern you can follow forever
@@ -378,7 +378,7 @@ Goal-specific programming guides for AI-assisted routine design and periodizatio
 3. **Flexibility**: Adapt training to life changes (travel, injury, schedule)
 4. **Progress tracking**: Log workouts, watch progression over months/years
 5. **Injury prevention**: Always prioritize form over weight
-6. **Rest weeks**: 1 deload week every 12-16 weeks
+6. **Rest weeks**: Deload every 8 weeks (see `references/recovery-best-practices.md`)
 7. **Age adaptation**: Training changes with age, focus on mobility and joint health
 8. **Social support**: Training partners, communities, or AI accountability
 
@@ -498,7 +498,7 @@ Goal-specific programming guides for AI-assisted routine design and periodizatio
 ### **Athletic Performance Nutrition**
 
 - **Calories**: Match energy expenditure (sport + training)
-- **Protein**: 1.6-2.0g per kg bodyweight (slightly higher if cutting weight)
+- **Protein**: See `references/recovery-best-practices.md` (canonical protein ranges by goal)
 - **Carb timing**: Around training sessions and sport practices
 - **Hydration**: Critical for performance, 35ml per kg + 500ml per hour exercise
 - **Electrolytes**: Sodium, potassium, magnesium especially with heavy sweat

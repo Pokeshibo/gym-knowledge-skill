@@ -58,6 +58,7 @@ Comprehensive recovery protocols for AI-assisted training optimization and injur
 |------|--------------------------|--------------------------|-----------|
 | **Muscle gain** | 1.6-2.2g | 0.73-1.0g | Maximize muscle protein synthesis |
 | **Fat loss + muscle maintain** | 2.0-2.5g | 0.91-1.14g | Preserve muscle in calorie deficit |
+| **Recomposition** | 2.0-2.5g | 0.91-1.14g | Same as fat loss; preserve/build muscle at maintenance or slight deficit |
 | **Maintenance** | 1.6-2.0g | 0.73-0.91g | Maintain existing muscle mass |
 | **Athletic performance** | 1.6-2.0g | 0.73-0.91g | Support training recovery |
 | **Aging (>65 years)** | 1.2-1.5g | 0.55-0.68g | Combat anabolic resistance |
@@ -86,6 +87,21 @@ Comprehensive recovery protocols for AI-assisted training optimization and injur
 | **Salmon** | 25g | 0.95 | Omega-3 + protein |
 | **Lentils/beans** | 8-9g | 0.7-0.8 | Plant-based, fiber + protein |
 | **Tofu/Tempeh** | 8-15g | 0.9 | Plant-based complete protein |
+
+### **Indian and Vegetarian Protein Sources (Approximate per 100g)**
+
+| Source | Approximate Protein | Serving Example | Notes |
+|--------|--------------------|-----------------|-------|
+| **Paneer** | 18-20g per 100g | 100g ≈ 18-20g | Complete dairy protein, versatile in curries |
+| **Dal (cooked)** | 8-10g per 100g (raw ~22-25g per 100g) | 1 cup cooked ≈ 16-18g | Pair with rice/roti for a complete amino acid profile |
+| **Curd / plain yogurt** | 3-4g per 100g | 200g ≈ 6-8g | Low-fat or full-fat; strained curd ~8-10g per 100g |
+| **Soy chunks (dry, TVP)** | 50-55g per 100g dry | 50g dry ≈ 25-28g (rehydrated) | Complete plant protein, high density, soak before cooking |
+| **Tofu** | 8-15g per 100g | 100g ≈ 10-14g (firm) | Firm/tofu blocks vary; complete plant protein |
+| **Rajma / chole (cooked)** | 8-9g per 100g | 1 cup cooked ≈ 14-16g | Legume + grain completes the profile |
+| **Moong sprouts (cooked)** | 7g per 100g | 1 cup ≈ 10-12g | Light, easy to digest |
+| **Greek yogurt (strained curd)** | 9-10g per 100g | 150g ≈ 14-15g | Good snack or breakfast base |
+
+Combine pulses/dal with grains (rice, roti, millets) across the day to cover essential amino acids. Vegetarian trainees can reach the protein targets in the table above with paneer, dal, curd, soy chunks, tofu, and dairy/plant protein powder.
 
 ### **Post-Workout Nutrition Window**
 
@@ -179,10 +195,9 @@ Comprehensive recovery protocols for AI-assisted training optimization and injur
 
 ### **Deload Weeks**
 
-#### **When to Deload**
-- **Every 8-12 weeks** of consistent training (minimum)
-- **Every 4-6 weeks** for advanced high-volume training
-- **When 2+ deload symptoms present**:
+#### **When to Deload (Canonical Rule)**
+- **Every 8 weeks** of consistent training: reduce volume by 50% for 5-7 days
+- **Or sooner when 2+ deload symptoms present**:
   - Persistent fatigue (48+ hours post-workout)
   - Strength declining 2+ workouts in a row
   - Joint pain or niggle that doesn't resolve
@@ -202,7 +217,7 @@ Comprehensive recovery protocols for AI-assisted training optimization and injur
 #### **Deload Week Guidelines**
 
 - **Plan ahead**: Schedule deload week in advance (part of periodization)
-- **Deload week 5**: After 4 weeks of progressive overload (common)
+- **Schedule**: Every 8 weeks, or after 7-8 weeks of progressive overload (see above)
 - **Active vs total**: Light movement OK (walking, mobility), avoid heavy training
 - **Nutrition**: Maintain protein, may reduce slightly if calorie deficit
 - **Sleep**: Prioritize 8+ hours during deload week
@@ -343,7 +358,7 @@ Comprehensive recovery protocols for AI-assisted training optimization and injur
 
 #### **Rest Day Nutrition**
 
-- **Protein**: Maintain normal intake (1.6-2.2g/kg) - muscle repair continues
+- **Protein**: Maintain normal intake from the protein table above - muscle repair continues
 - **Calories**: May slightly reduce if complete rest (no training energy expenditure)
 - **Hydration**: Same or slightly less than training days
 - **Carbs**: May reduce slightly on complete rest days if in fat loss phase
