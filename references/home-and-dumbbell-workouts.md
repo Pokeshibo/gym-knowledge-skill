@@ -100,7 +100,7 @@ See `references/splitting-guide.md` for how to choose between 3, 4, 5, or 6 days
 - Clear the area, use a non-slip mat, and test stability before loading any surface
 - Do not do overhead dumbbell presses in a low-ceiling space
 - Set down dumbbells with control (hips/knees bent, not rounding the back)
-- If pain occurs, follow `references/injury-substitutions.md` — and stop and refer to a doctor for the red flags listed in `SKILL.md`
+- If pain occurs, follow `references/injury-substitutions.md`; for red flags in `SKILL.md`, stop training and get medical care with no workaround plan
 
 ---
 

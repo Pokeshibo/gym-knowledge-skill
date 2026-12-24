@@ -1,7 +1,7 @@
 # Exercise Injury Substitutions Reference
 
 ## **Purpose**
-Exercise substitutions for common training injuries and limitations, allowing AI-assisted program modification. **IMPORTANT: Consult a doctor or physiotherapist for any persistent pain or diagnosed injury before starting modified routines.**
+Exercise substitutions for common training injuries and limitations, allowing AI-assisted program modification. Coach with safe options first and add a brief caution where relevant (see Safety Warnings below).
 
 ## **Shoulder Injuries/limitations**
 
@@ -49,14 +49,14 @@ Exercise substitutions for common training injuries and limitations, allowing AI
 **Herniated Disc (Lumbar / Lower Back)**:
 - Avoid: Heavy deadlifts and squats, sit-ups, toe touches, spinal flexion under load, high-impact movements
 - Substitute: Pelvic tilts, bird-dog, glute bridges, leg press within a pain-free range
-- Focus: Neutral spine, core stability without spinal flexion; get medical clearance before loading
-- **See a doctor or physiotherapist** — a herniated disc is a diagnosed injury, not a programming detail
+- Focus: Neutral spine, core stability without spinal flexion; confirm doctor clearance and any limits before loading
+- Brief caution: a herniated disc is a diagnosed injury — coach within the doctor's or physiotherapist's limits
 
 **Cervical Issues (Neck)**:
 - Avoid: Overhead pressing, shrugs under heavy load, head-forward positions, neck bridges, heavy back squats with bar on neck
 - Substitute: Landmine or light dumbbell floor press, wall slides, chin tucks (gentle, pain-free), band pull-aparts, chest-supported rows
 - Focus: Upright posture, scapular retraction, avoiding neck extension or compression
-- **See a doctor or physiotherapist** for neck pain, radiating symptoms, or numbness/tingling
+- Brief caution: neck pain, radiating symptoms, or numbness/tingling require medical evaluation before loading
 
 **Chronic Lower Back Stiffness**:
 - Avoid: Heavy deadlifts, squats below parallel if painful
@@ -236,31 +236,13 @@ Exercise substitutions for common training injuries and limitations, allowing AI
 
 ## **⚠️ Safety Warnings**
 
-**STOP IMMEDIATELY AND REFER TO A DOCTOR OR EMERGENCY SERVICES IF:**
-- **Chest pain, chest pressure, or pain spreading to the arm, jaw, neck, or back**
-- **Fainting, dizziness, or near-fainting during exercise**
-- **Numbness, tingling, or loss of sensation**
-- **Severe shortness of breath, irregular heartbeat, or palpitations**
-- **Sudden severe headache, confusion, or one-sided weakness**
+**Strict red flags — stop training and get medical care, with no workaround plan:** chest pain or pressure (including pain spreading to arm, jaw, neck, or back), fainting, numbness or loss of sensation, severe shortness of breath, irregular heartbeat or palpitations, sudden severe headache, confusion, or one-sided weakness. Offer to help with a gradual return once a doctor clears them.
 
-**SEE A DOCTOR OR PHYSIOTHERAPIST BEFORE TRAINING IF:**
-- You are pregnant or postpartum
-- You are a teenager / minor (supervision and age-appropriate loading required)
-- You have a heart condition, high blood pressure, diabetes, or another chronic medical condition
-- You have a diagnosed injury (herniated disc, torn ligament, etc.) or had recent surgery
+**Pregnancy, heart conditions, blood pressure, diabetes, diagnosed injuries, or post-surgical rehab:** ask whether a doctor has cleared exercise and what limits were given. Coach within those limits if cleared; if not cleared, ask for clearance and give only general information meanwhile.
 
-**SEE A DOCTOR OR PHYSIOTHERAPIST IF:**
-- You have sharp or persistent joint pain that doesn't improve within 48 hours
-- You experience swelling along with exercise pain
-- Pain radiates down your arms or legs
+**Teenagers:** coach normally with technique, moderate loads, 2-3 reps in reserve, gradual progression, and adult/coach supervision; no unsupervised maximal attempts.
 
-**DO NOT:**
-- Ignore sharp or worsening pain during exercise
-- Continue exercise that causes joint pain (muscle fatigue is different from joint pain)
-- Use exercise substitutions as a substitute for professional medical advice
-- Modify routines without considering your individual health circumstances
-
-**REMEMBER:** These substitutions are educational references only. Individual responses vary. Always prioritize your health and consult qualified professionals for personalized advice.
+**Other pain:** sharp or worsening joint pain, swelling, pain radiating down an arm or leg, or pain persisting 48+ hours — swap the exercise and add a 1-2 line note to see a doctor or physiotherapist if it continues. Keep cautions brief and do not repeat them in every reply.
 
 ---
 

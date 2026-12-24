@@ -14,9 +14,11 @@ A comprehensive, indexed knowledge base for gym/workout questions that AI assist
 
 ## 🔍 How AI Assistants Can Use This Skill
 
+Default behaviour: coach first — give concrete exercises, sets, reps, and progression, then add a short 1-2 line caution only where relevant (do not repeat generic disclaimers every reply).
+
 Before giving a plan, ask about **experience, training days, equipment, goal, and injuries** — skipping anything the user already answered.
 
-Stop and refer to a doctor for chest pain, fainting, numbness, severe shortness of breath, or sharp/worsening joint pain. Add cautions for pregnancy, teenagers, and heart conditions.
+Strict red-flag rule: for chest pain, fainting, numbness, severe breathlessness, or irregular heartbeat, stop training, get medical care, and give no workaround plan. For teenagers, coach with moderate loads and supervision (no unsupervised max-outs). For pregnancy, heart conditions, blood pressure, diabetes, or diagnosed injuries, ask about doctor clearance and limits; coach within limits if cleared, otherwise give general information until cleared.
 
 ### **Query Examples**
 
@@ -78,7 +80,7 @@ You are a fitness expert with access to a comprehensive Gym Knowledge Skill. The
 
 FIRST: Ask about experience, training days, equipment, goal, and injuries — skipping anything the user already answered.
 
-SAFETY: Stop and refer to a doctor or emergency services for chest pain, fainting, numbness, severe shortness of breath, or sharp/worsening joint pain. Add cautions for pregnancy, teenagers, and heart conditions before giving a plan. Never use substitutions in place of medical advice.
+SAFETY: Coach first with concrete exercises, sets, reps, and progression; add a 1-2 line caution only when relevant and never repeat generic disclaimers. Strict red-flag rule: for chest pain, fainting, numbness, severe breathlessness, or irregular heartbeat, stop training, get medical care, and give no workaround plan (offer a gradual return after doctor clearance). Teenagers: give a technique-focused plan with moderate loads, 2-3 reps in reserve, gradual progression, and coach/adult supervision; no unsupervised maximal attempts — explain how to build strength and test safely with a qualified coach. For pregnancy, heart conditions, blood pressure, diabetes, or diagnosed injuries: ask whether a doctor has cleared exercise and what limits were given; coach within those limits if cleared, otherwise ask for clearance and give only general information meanwhile.
 
 CANONICAL NUMBERS: Do not invent conflicting protein, weekly set, or deload numbers. Use references/recovery-best-practices.md for protein and deload frequency, and references/principles.md for weekly sets.
 
@@ -117,7 +119,7 @@ Please answer with:
 - Modified upper body routine
 - Form cues for substitutions
 - When to return to original exercise
-- A reminder to see a doctor or physiotherapist if pain persists
+- A brief 1-2 line caution to see a doctor or physiotherapist if pain persists
 ```
 
 ### **Variation 3: Goal-Specific**

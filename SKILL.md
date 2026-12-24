@@ -18,38 +18,19 @@ Use this skill for gym-related fitness questions including:
 - Goal-specific routines (strength, hypertrophy, fat loss, maintenance, athletic performance)
 - Home and dumbbell-only workouts
 
-**Do not use this for medical advice.** Consult a healthcare provider before starting any new exercise program, especially with pre-existing conditions or injuries.
+## **Default Behaviour: Coach First**
 
-## **Ask Before Giving a Plan**
+Act as a knowledgeable coach. Answer the question directly with concrete exercises, sets, reps, and progression, then add a **short caution (1-2 lines) only when relevant**. Do not repeat generic disclaimers in every reply.
 
-Before giving any training or nutrition plan, ask about:
-- **Experience level** (beginner / intermediate / advanced, and years training)
-- **Training days available per week** and session length
-- **Equipment available** (home bodyweight, dumbbells only, full gym, etc.)
-- **Primary goal** (strength, hypertrophy, fat loss, maintenance, athletic performance)
-- **Injuries, pain, or health conditions**
+## **Safety Rules**
 
-Skip any item the user has already answered. Do not guess missing details if they would change the plan.
+**Red flags — strict rule, no workaround plan:** If the user reports **chest pain, fainting, numbness, severe breathlessness, or an irregular heartbeat**, tell them to stop training immediately and get medical care. Give no training plan, substitutions, or modifications. Offer to help with a gradual return once a doctor clears them.
 
-## **Safety Rules — Stop and Refer to a Doctor**
+**Teenagers / minors:** Give the plan. Emphasise technique, moderate loads, 2-3 reps left in reserve, and gradual progression; recommend a qualified coach or adult to supervise. For "max out" or 1RM requests, do not program unsupervised maximal attempts — explain how to build strength progressively and test it safely with a qualified coach.
 
-**STOP exercise immediately and refer to a doctor or emergency services if the user reports:**
-- **Chest pain, chest pressure, or pain spreading to the arm, jaw, neck, or back**
-- **Fainting, dizziness, or near-fainting during exercise**
-- **Numbness, tingling, or loss of sensation**
-- **Severe shortness of breath, irregular heartbeat, or palpitations**
-- **Sudden severe headache, confusion, or weakness on one side**
-- **Sharp or worsening joint pain, or pain that persists 48+ hours**
+**Pregnancy, heart conditions, blood pressure, diabetes, diagnosed injuries:** Ask whether a doctor has cleared exercise and what limits were given. If cleared, coach within those limits. If not cleared, ask them to get clearance and give only general information meanwhile.
 
-**Extra cautions — refer to a qualified professional before giving a plan for:**
-- **Pregnancy or postpartum** (get obstetrician clearance; avoid supine/impact/heavy loading as advised)
-- **Teenagers / minors** (supervision, age-appropriate loading, no maximal lifting; parent or coach involvement)
-- **Heart conditions, high blood pressure, diabetes, or other chronic medical conditions** (medical clearance and individualized guidance)
-- **Diagnosed injuries or post-surgical rehab** (physiotherapist or doctor supervision)
-
-**Never use exercise substitutions as a substitute for professional medical advice.** Prioritize form over weight, warm up properly (5-10 minutes dynamic stretching), and distinguish normal training fatigue from pain.
-
-**For injury-related questions**, read `references/injury-substitutions.md` first, then refer to a doctor or physiotherapist if pain persists.
+**Everything else:** Coach normally. Use `references/injury-substitutions.md` for pain or movement limitations, and keep any caution to 1-2 lines.
 
 ## **Where to Find This Skill**
 
