@@ -1,0 +1,166 @@
+{
+  "goal_profiles": {
+    "hypertrophy": {
+      "optimal_split": "ppl_or_upper_lower",
+      "optimal_weekly_volume_sets_per_muscle": "10_to_20",
+      "optimal_rep_range": "6_to_12",
+      "optimal_intensity_percent_1rm": "65_to_80",
+      "optimal_rest_between_sets": "60_to_90_seconds",
+      "optimal_training_frequency": "2_to_3x_per_muscle_per_week",
+      "optimal_sets_per_exercise": "3_to_4",
+      "optimal_total_sessions_per_week": "3_to_5",
+      "key_principles": [
+        "mechanical_tension",
+        "metabolic_stress",
+        "muscle_damage"
+      ],
+      "exercise_selection_ratio": "60_compounds_40_isolation",
+      "progression_methods": [
+        "add_reps_at_same_weight",
+        "increase_weight_when_all_sets_completed_at_target_rpe",
+        "add_sets_every_2_to_3_weeks"
+      ],
+      "nutrition_guidelines": {
+        "protein_per_kg": "1.6_to_2.2",
+        "calorie_surplus_percent": "3_to_5",
+        "meal_frequency": "3_to_4_meals_spaced_3_to_4_hours_apart"
+      },
+      "sample_weekly_structure": {
+        "training_days": 4_to_5,
+        "rest_days": 2_to_3,
+        "deload_week": "every_8_to_12_weeks"
+      }
+    },
+    "strength": {
+      "optimal_split": "full_body_or_upper_lower",
+      "optimal_weekly_volume_sets_per_muscle": "5_to_8",
+      "optimal_rep_range": "1_to_6",
+      "optimal_intensity_percent_1rm": "80_to_100",
+      "optimal_rest_between_sets": "2_to_5_minutes",
+      "optimal_training_frequency": "2_to_3x_per_muscle_per_week",
+      "optimal_sets_per_exercise": "3_to_5",
+      "optimal_total_sessions_per_week": "3",
+      "key_principles": [
+        "central_nervous_system_adaptation",
+        "neuromuscular_efficiency",
+        "force_production"
+      ],
+      "exercise_selection_ratio": "80_compounds_20_accessory",
+      "progression_methods": [
+        "double_progression",
+        "triple_progression",
+        "1rm_test_every_8_to_12_weeks",
+        "deload_every_4_to_6_weeks"
+      ],
+      "nutrition_guidelines": {
+        "protein_per_kg": "1.6_to_2.0",
+        "calorie_target": "maintenance_or_slight_surplus",
+        "carb_timing": "around_training_sessions",
+        "creatine": "5g_daily"
+      },
+      "sample_weekly_structure": {
+        "training_days": 3,
+        "rest_days": 4,
+        "deload_week": "every_4_to_6_weeks"
+      }
+    },
+    "fat_loss": {
+      "optimal_split": "full_body_or_upper_lower_circuit",
+      "optimal_weekly_volume_sets_per_muscle": "10_to_15",
+      "optimal_rep_range": "8_to_15",
+      "optimal_intensity_percent_1rm": "60_to_75",
+      "optimal_rest_between_sets": "30_to_60_seconds",
+      "optimal_training_frequency": "3_to_5x_per_week",
+      "optimal_sets_per_exercise": "3",
+      "optimal_total_sessions_per_week": "3_to_5",
+      "key_principles": [
+        "calorie_expenditure",
+        "muscle_maintenance",
+        "metabolic_condtioning"
+      ],
+      "exercise_selection_ratio": "70_compounds_30_circuit_finishers",
+      "progression_methods": [
+        "maintain_strength_while_in_deficit",
+        "auto-regulate_based_on_energy_levels",
+        "increase_non_training_activity"
+      ],
+      "nutrition_guidelines": {
+        "protein_per_kg": "2.0_to_2.5",
+        "calorie_deficit": "300_to_500_below_maintenance",
+        "carb_cycling": "higher_carbs_training_days_lower_carbs_rest_days",
+        "hydration": "3_to_4_liters_daily",
+        "fiber": "25_to_35g_daily"
+      },
+      "sample_weekly_structure": {
+        "training_days": 3_to_5,
+        "cardio_sessions": "2_to_3_sessions_20_to_40_minutes",
+        "deload_week": "every_8_to_12_weeks_or_when_energy_very_low"
+      }
+    },
+    "maintenance": {
+      "optimal_split": "any_3_to_4_day_split",
+      "optimal_weekly_volume_sets_per_muscle": "3_to_8",
+      "optimal_rep_range": "8_to_12",
+      "optimal_intensity_percent_1rm": "60_to_75",
+      "optimal_rest_between_sets": "60_to_90_seconds",
+      "optimal_training_frequency": "2_to_3x_per_week_total_body",
+      "optimal_sets_per_exercise": "2_to_3",
+      "optimal_total_sessions_per_week": "3",
+      "key_principles": [
+        "long_term_adherence",
+        "sustainable_volume",
+        "injury_prevention"
+      ],
+      "exercise_selection_ratio": "50_compounds_50_maintenance_accessory",
+      "progression_methods": [
+        "maintain_current_levels_no_ambitious_progression",
+        "focus_on_form_and_consistency",
+        "deload_every_12_to_16_weeks"
+      ],
+      "nutrition_guidelines": {
+        "protein_per_kg": "1.6_to_2.0",
+        "calorie_target": "maintenance",
+        "sustainable_eating_pattern": "find_pattern_can_follow_forever"
+      },
+      "sample_weekly_structure": {
+        "training_days": 3,
+        "rest_days": 4,
+        "deload_week": "every_12_to_16_weeks_minimum"
+      }
+    },
+    "athletic_performance": {
+      "optimal_split": "ppl_or_sport_specific",
+      "optimal_weekly_volume_sets_per_muscle": "varies_by_sport",
+      "optimal_rep_range": "varies_by_focus_3_to_8_power_10_to_15_endurance",
+      "optimal_intensity_percent_1rm": "70_to_85",
+      "optimal_rest_between_sets": "2_to_3_minutes_power_or_30_to_60s_conditioning",
+      "optimal_training_frequency": "2_to_4x_gym_per_week_plus_sport_practices",
+      "optimal_sets_per_exercise": "3_to_4",
+      "optimal_total_sessions_per_week": "varies",
+      "key_principles": [
+        "sport_specificity",
+        "power_development",
+        "injury_prevention",
+        "minimize_gym_interference_with_sport"
+      ],
+      "exercise_selection_ratio": "compounds_power_focus + sport_specific",
+      "progression_methods": [
+        "periodized_blocks_anatomical_adaptation_hypertrophy_strength_peak",
+        "deload_weeks_built_into_seasonal_cycle",
+        "velocity_based_auto_regulate_if_available"
+      ],
+      "nutrition_guidelines": {
+        "protein_per_kg": "1.6_to_2.0",
+        "carb_timing": "around_training_and_sport_practices",
+        "hydration": "critical_for_performance_35ml_per_kg_plus_during_exercise",
+        "electrolytes": "sodium_potassium_magnesium_for_heavy_sweaters"
+      },
+      "sample_weekly_structure": {
+        "gym_days": 2_to_4,
+        "sport_practices": "varies_by_sport",
+        "plyometrics": "2_to_3x_per_week_low_volume",
+        "deload": "in_season_maintain_off_season_build"
+      }
+    }
+  }
+}

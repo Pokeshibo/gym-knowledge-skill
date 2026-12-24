@@ -1,0 +1,76 @@
+{
+  "split_matrix": {
+    "training_days": {
+      "3": {
+        "beginner": "full_body",
+        "intermediate": "full_body_or_upper_lower_alternating",
+        "advanced": "ppl_3x_week_one_cycle"
+      },
+      "4": {
+        "beginner": "upper_lower",
+        "intermediate": "upper_lower_4x_week",
+        "advanced": "ppl_4x_week_two_cycles"
+      },
+      "5": {
+        "beginner": "upper_lower_plus_accessory",
+        "intermediate": "upper_lower_plus_accessory_or_ppl_5x_week",
+        "advanced": "ppl_5_to_6x_week_hybrid"
+      },
+      "6": {
+        "beginner": "upper_lower_3x_plus_full_body_3x",
+        "intermediate": "ppl_2x_week_or_upper_lower_3x_plus_accessory",
+        "advanced": "ppl_6x_week_or_bro_split"
+      },
+      "7": {
+        "beginner": "not_recommended",
+        "intermediate": "advanced_ppl_variation",
+        "advanced": "advanced_split_with_auto_regulation"
+      }
+    },
+    "experience_to_split": {
+      "beginner": "full_body_3x_week",
+      "intermediate": "upper_lower_4x_week_or_ppl_3x_week",
+      "advanced": "ppl_5_to_6x_week_or_specialized"
+    },
+    "goal_to_optimal_split": {
+      "hypertrophy": "ppl_or_upper_lower",
+      "strength": "full_body_or_upper_lower",
+      "fat_loss": "full_body_or_upper_lower_circuit",
+      "maintenance": "any_3_to_4_day_split",
+      "athletic_performance": "ppl_or_sport_specific"
+    },
+    "split_characters": {
+      "full_body": "FB",
+      "upper_lower": "UL",
+      "push_pull_legs": "PPL",
+      "bro_split": "BS",
+      "hybrid": "HL"
+    },
+    "frequency_guides": {
+      "full_body": {
+        "optimal_days": 3,
+        "muscles_per_session": "all_major",
+        "weekly_per_muscle": 3,
+        "best_for": "beginners_strength_3_days"
+      },
+      "upper_lower": {
+        "optimal_days": 4,
+        "muscles_per_session": "upper_or_lower_half",
+        "weekly_per_muscle": 2,
+        "best_for": "intermediates_balanced_4_days"
+      },
+      "push_pull_legs": {
+        "optimal_days": 3_to_6,
+        "muscles_per_session": "one_push_one_pull_one_legs",
+        "weekly_per_muscle": "1_to_3_depending_on_frequency",
+        "best_for": "natural_trainees_efficient_3_to_6_days"
+      },
+      "bro_split": {
+        "optimal_days": 5_to_6,
+        "muscles_per_session": "one_body_part_per_session",
+        "weekly_per_muscle": 1,
+        "best_for": "advanced_bodybuilding_5_to_6_days"
+      }
+    }
+  }
+}
