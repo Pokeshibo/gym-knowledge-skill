@@ -1,5 +1,7 @@
 # Gym Knowledge Skill
 
+![Gym Knowledge logo](docs/logo.png)
+
 A coach-first, indexed knowledge base for gym and workout questions — workout splits, exercise form, home and dumbbell-only routines, programming, recovery, nutrition and injury substitutions. AI assistants use it to give concrete, safe training plans with short, relevant cautions.
 
 ## Install (Claude Code)
